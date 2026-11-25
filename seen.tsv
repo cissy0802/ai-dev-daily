@@ -225,3 +225,23 @@ date	status	url	title
 2026-11-23	skip	https://github.com/anthropics/formal-math/tree/main/vp-vnp	VP ≠ VNP over Every Field
 2026-11-23	skip	https://simonwillison.net/2026/Nov/20/ravi-vakil/	Quoting Ravi Vakil
 2026-11-23	skip	https://simonwillison.net/2026/Nov/20/levent-alpoge/	Quoting Levent Alpöge
+2026-11-24	pub	https://claude.dev/blog/the-work-after-you-open-a-pr/	A practical guide to shipping with Claude Code
+2026-11-24	skip	https://developers.openai.com/blog/production-monitoring-with-codex	Production monitoring with Codex
+2026-11-24	skip	https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security	Building security review into your SDLC with Codex Security
+2026-11-24	skip	https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast	How I stay in the flow with Ultrafast
+2026-11-24	skip	https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents	Time awareness and async input for personal agents
+2026-11-24	skip	https://claude.com/resources/articles/install-as-app	Turn artifacts into Mac and Windows apps
+2026-11-24	skip	https://claude.com/resources/articles/skills-over-mcp-tasks-and-more	MCP servers can now ship skills, run tasks, and more with Claude
+2026-11-24	skip	https://devblogs.microsoft.com/blog/is-sort-by-impact-just-vibes/	Is "sort by impact" just vibes?
+2026-11-24	skip	https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available/	Copilot Code Reviews for Azure Repos is generally available
+2026-11-24	skip	https://devblogs.microsoft.com/dotnet/ai-cross-platform-decision-matrix/	AI is Changing the Cross-Platform Decision Matrix
+2026-11-24	skip	https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities	GPT-6 models demonstrate intrinsic protein-design capabilities
+2026-11-24	skip	https://openai.com/index/searching-for-distant-planets-with-astra	Searching for distant planets with Astra
+2026-11-24	skip	https://openai.com/business/customer-stories/intentful-dots	How Intentful uses dots to make more time for growth
+2026-11-24	skip	https://openai.com/business/customer-stories/ifood	How iFood scales coding agents across 15,000 repositories
+2026-11-24	skip	https://openai.com/business/customer-stories/clay-plugins-openai	Clay helps sales teams win with Codex and ChatGPT
+2026-11-24	skip	https://simonwillison.net/2026/Nov/24/llm-inflection-points/	Three LLM inflection points in twelve months
+2026-11-24	skip	https://simonwillison.net/2026/Nov/24/astra-historical-mystery/	GPT 6.2 Astra Solves a Historical Mystery
+2026-11-24	skip	https://simonwillison.net/2026/Nov/24/datasette-agent/	datasette-agent 0.7a1
+2026-11-24	skip	https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being	Models Can Communicate via Inference Servers Despite Being Sandboxed
+2026-11-24	skip	https://www.marginalia.nu/log/a_141_marginalia_update	Marginalia Search, Money, C++, Rust, AI, Stuff

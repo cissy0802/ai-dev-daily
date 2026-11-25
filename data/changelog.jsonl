@@ -124,3 +124,4 @@
 {"date": "2026-11-18", "id": "meta-ads-technique-propagation-agents", "action": "add", "note": "Meta 广告技术移植 agent（先标准模板再交判断、按阶段度量召回/人工干预/自修复）；度量 synthesis 第 5 条、Agent 运维 synthesis 第 4 条补引用"}
 {"date": "2026-11-19", "id": "microsoft-finops-ai-token-spend", "action": "add", "note": "Microsoft IT 的 FinOps for AI（先计量再设上限、11 月起向员工展示自身 token 花费、按最便宜工具优先的选择路径）；推广打法 synthesis 第 3 条补引用"}
 {"date": "2026-11-23", "id": "anthropic-working-with-ai-58-companies", "action": "add", "note": "Anthropic 经济学团队 58 家企业客户访谈（自上而下自动化与自下而上采纳都有局限，高价值用例伴随拓宽岗位、调人到瓶颈环节、共享数据与平台）；组织与角色 synthesis 第 3、5 条补引用"}
+{"date": "2026-11-24", "id": "anthropic-claude-code-post-pr-agent", "action": "add", "note": "Claude Code 团队把开 PR 后的跟进交给看守 agent（3 次推送上限、不合并、不提交规则文件、调用者负责）；工程流程 synthesis 第 6 条补引用"}
