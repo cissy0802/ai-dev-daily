@@ -245,3 +245,16 @@ date	status	url	title
 2026-11-24	skip	https://simonwillison.net/2026/Nov/24/datasette-agent/	datasette-agent 0.7a1
 2026-11-24	skip	https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being	Models Can Communicate via Inference Servers Despite Being Sandboxed
 2026-11-24	skip	https://www.marginalia.nu/log/a_141_marginalia_update	Marginalia Search, Money, C++, Rust, AI, Stuff
+2026-11-25	pub	https://www.anthropic.com/research/migrating-api-to-rust	Migrating our Messages API to Rust
+2026-11-25	skip	https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/	Do inconsistent docs hurt AI coding agents?
+2026-11-25	skip	https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/	How to choose the next safe step in application modernization
+2026-11-25	skip	https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/	Art of play in the age of AI
+2026-11-25	skip	https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/	These are the gifts developers will actually want
+2026-11-25	skip	https://simonwillison.net/2026/Nov/25/scott-aaronson/	Quoting Scott Aaronson
+2026-11-25	skip	https://simonwillison.net/2026/Nov/25/datasette-charts/	datasette-charts 0.3a0
+2026-11-25	skip	https://simonwillison.net/2026/Nov/24/datasette-charts-2/	datasette-charts 0.2a1
+2026-11-25	skip	https://simonwillison.net/2026/Nov/24/datasette-charts/	datasette-charts 0.2a0
+2026-11-25	skip	https://simonwillison.net/2026/Nov/23/datasette-charts/	datasette-charts 0.1a0
+2026-11-25	skip	https://bjin.github.io/go-codegolf-benchmark/#leaderboard	GPT-6.2 Astra is the first model to beat Googlers' code golf records
+2026-11-25	skip	https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features	The New York Times warns photographers not to update Photoshop over AI features
+2026-11-25	skip	https://twitter.com/thsottiaux/status/2125784147889393806	OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster
