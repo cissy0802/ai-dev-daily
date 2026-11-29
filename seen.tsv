@@ -258,3 +258,15 @@ date	status	url	title
 2026-11-25	skip	https://bjin.github.io/go-codegolf-benchmark/#leaderboard	GPT-6.2 Astra is the first model to beat Googlers' code golf records
 2026-11-25	skip	https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features	The New York Times warns photographers not to update Photoshop over AI features
 2026-11-25	skip	https://twitter.com/thsottiaux/status/2125784147889393806	OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster
+2026-11-28	pub	https://openai.com/index/research-acceleration-jagged-frontier	Research acceleration: The jagged frontier
+2026-11-28	skip	https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/	Code-driven AI illustrations are more useful than images from dedicated image models
+2026-11-28	skip	https://simonwillison.net/2026/Nov/28/datasette-charts-pie/	datasette-charts-pie 0.1a0
+2026-11-28	skip	https://simonwillison.net/2026/Nov/27/datasette-charts/	datasette-charts 0.4a0
+2026-11-28	skip	https://simonwillison.net/2026/Nov/27/datasette-mcp/	datasette-mcp 0.4
+2026-11-28	skip	https://simonwillison.net/2026/Nov/26/jack-despain-zhou/	Quoting Jack Despain Zhou
+2026-11-28	skip	https://simonwillison.net/2026/Nov/26/sqlite3-rsync/	sqlite3_rsync: Database Remote-Copy Tool For SQLite
+2026-11-28	skip	https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/	Verifiable Social Reasoning for LLM Assistants
+2026-11-28	skip	https://xinyadu.github.io/blog/claude-code-sabotage.html	Does Task Framing Change How Claude Code Works? A Preliminary Study
+2026-11-28	skip	https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/	AI agents now control part of DeepMind's compute（二手，原始来源为播客，无可读原文）
+2026-11-28	skip	https://janlukas.blog/posts/ai-self-hosting	AI made self-hosting fun again
+2026-11-28	skip	https://koppar.ai/blog/lte-modem-bring-up/	The AI-designed USB-C LTE Modem is built, and it makes calls
