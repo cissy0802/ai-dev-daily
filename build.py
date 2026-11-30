@@ -232,6 +232,8 @@ def entry_html(e: dict, cats_by_slug: dict, here: str, lang: str) -> str:
         items = "".join(f"<li><q>{esc(n)}</q></li>" for n in e["numbers"])
         note = f'<span class="note">{t["basis"]}{f(e, "denominator_notes", lang)}</span>' if e.get("denominator_notes") else ""
         nums = f'<div class="nums"><ul>{items}</ul>{note}</div>'
+    # Revision note sits inside the fold: after a site-wide rewrite every entry carries one,
+    # and showing it above "what to borrow" would put the same line on every card.
     upd = f'<p class="upd">{t["upd_on"]} {esc(e["updated"])}: {f(e, "update_note", lang)}</p>' if e.get("updated") else ""
     extra = []
     if e.get("commentary_url"):
@@ -246,10 +248,10 @@ def entry_html(e: dict, cats_by_slug: dict, here: str, lang: str) -> str:
             f'<h3>{f(e, "headline", lang)}</h3>\n'
             f'<div class="meta"><span class="org">{esc(e["org"])}</span>{esc(e["date"])} · '
             f'<a class="src" href="{esc(e["url"])}" target="_blank">{esc(e["title"])}</a></div>\n'
-            f'{upd}<div class="so"><b>{t["borrow"]}</b>{f(e, "transferable", lang)}</div>\n'
+            f'<div class="so"><b>{t["borrow"]}</b>{f(e, "transferable", lang)}</div>\n'
             f'<details><summary>{t["fold"]}</summary>\n'
             f"<p>{f(e, 'what_they_do', lang)}</p>\n{nums}\n"
-            f'<div class="cold"><b>{t["cold"]}</b>{f(e, "caveats", lang)}</div></details>\n{also}</article>')
+            f'<div class="cold"><b>{t["cold"]}</b>{f(e, "caveats", lang)}</div>{upd}</details>\n{also}</article>')
 
 
 def strip(s: str) -> str:
