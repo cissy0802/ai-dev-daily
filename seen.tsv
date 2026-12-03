@@ -270,3 +270,40 @@ date	status	url	title
 2026-11-28	skip	https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/	AI agents now control part of DeepMind's compute（二手，原始来源为播客，无可读原文）
 2026-11-28	skip	https://janlukas.blog/posts/ai-self-hosting	AI made self-hosting fun again
 2026-11-28	skip	https://koppar.ai/blog/lte-modem-bring-up/	The AI-designed USB-C LTE Modem is built, and it makes calls
+2026-12-02	pub	https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/	More agents, fewer blind spots: Inside GitHub Copilot code review
+2026-12-02	pub	https://www.anthropic.com/research/finding-logic-bugs	Finding logic bugs without general-purpose bug oracles
+2026-12-02	skip	https://www.anthropic.com/research/server-firmware-vulnerability	Finding and fixing an 18-year-old vulnerability in server firmware
+2026-12-02	skip	https://www.anthropic.com/research/wellbeing-ai-use	Skill changes, augmentation, or resignation: How people’s views of AI tracked their wellbeing
+2026-12-02	skip	https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock	Claude Managed Agents for Amazon Bedrock
+2026-12-02	skip	https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise	Claude projects beta on Team and Enterprise
+2026-12-02	skip	https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws	New ways to build with Claude on AWS
+2026-12-02	skip	https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories	Run Claude on premises via AWS AI factories
+2026-12-02	skip	https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/	待存档：Covert underperformance on safety research tasks（存档存在但 web.archive.org 本次被出网策略拦截）
+2026-12-02	skip	https://openai.com/index/the-demand-for-frontier-intelligence	The demand for frontier intelligence
+2026-12-02	skip	https://openai.com/index/people-must-remain-in-control-of-the-future	People must remain in control of the future
+2026-12-02	skip	https://openai.com/index/expanding-our-salesforce-partnership	OpenAI and Salesforce expand partnership
+2026-12-02	skip	https://openai.com/index/joint-statement-post-quantum-cryptography	Joint statement on transition to post-quantum cryptography
+2026-12-02	skip	https://openai.com/index/bringing-dots-to-more-people-in-chatgpt	Bringing dots to more people in ChatGPT
+2026-12-02	skip	https://openai.com/index/openai-aws-reinvent-2026	OpenAI and AWS expand partnership at re:Invent
+2026-12-02	skip	https://openai.com/business/customer-stories/leave-a-nest	How Leave a Nest’s CIO caught an outdated slide with his dot
+2026-12-02	skip	https://openai.com/business/customer-stories/godaddy	How GoDaddy brings OpenAI Daybreak into everyday security work
+2026-12-02	skip	https://openai.com/business/customer-stories/momentic	Momentic builds software tests that adapt as products change
+2026-12-02	skip	https://openai.com/business/customer-stories/netomi-2026	Netomi unlocks the agentic web for the enterprise
+2026-12-02	skip	https://openai.com/business/customer-stories/smart-biz-it-dots	Smart Biz iT builds a cyber coach for small businesses with dots
+2026-12-02	skip	https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/	How do you build securely when AI is writing more of the code?
+2026-12-02	skip	https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/	Private vulnerability reporting is reshaping open source security on GitHub
+2026-12-02	skip	https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/	Bringing climate risk into focus with GenFocal
+2026-12-02	skip	https://simonwillison.net/2026/Nov/29/lennys-podcast/	Lenny's Podcast: Coding is solved—now what do we do?
+2026-12-02	skip	https://simonwillison.net/2026/Dec/1/josh-dunsterville/	Quoting Josh Dunsterville
+2026-12-02	skip	https://simonwillison.net/2026/Dec/1/ty/	ty 1.0
+2026-12-02	skip	https://simonwillison.net/2026/Dec/1/at-protocol-spaces/	AT Protocol: The Spaces Public Beta is Now Live
+2026-12-02	skip	https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/	Large CSV imports in Datasette (Datasette Advent Day 1)
+2026-12-02	skip	https://simonwillison.net/2026/Dec/2/datasette-charts/	Datasette Charts: Datasette Advent Day 2
+2026-12-02	skip	https://simonwillison.net/2026/Nov/30/week-progress/	Week Progress
+2026-12-02	skip	https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html	Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI style issues（2026-11-23，超出时间窗）
+2026-12-02	skip	https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html	Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
+2026-12-02	skip	https://gamemaker.io/en/blog/gamemaker-ai-contributions	GameMaker adopts Godot's AI policy
+2026-12-02	skip	https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem	AI adoption is an org design problem
+2026-12-02	skip	https://www.dwarkesh.com/p/no-internal-external-gap	Anthropic and OpenAI should release their secret internal models
+2026-12-02	skip	https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/	The bitter lesson ate your AI factory
+2026-12-02	skip	https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/	How DoorDash reduced LLM search costs by 98% without losing accuracy
