@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>非工程职能 — AI-native 转型笔记</title>
 <style>
@@ -66,15 +67,15 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="container">
 <header>
 <span class="tag">AI-NATIVE · NON-ENG</span>
-<h1>非工程职能</h1>
-<h2>销售、财务、法务、市场、数据等非工程团队，怎么把 agent 用到实处？</h2>
+<h1 data-tts="ca786ae6da6dc690">非工程职能</h1>
+<h2 data-tts="525e5ea6b4c9c5ad">销售、财务、法务、市场、数据等非工程团队，怎么把 agent 用到实处？</h2>
 <div class="date">25 篇来源 · 更新于 2026-12-03 · BigCat</div>
 </header>
-<section class="synthesis narrow"><h2>// 目前能学到的</h2><ol><li><strong>准确率靠补上下文和做验证，换更强的模型解决不了。</strong><a href="#e-anthropic-anthropic-enables-self-service-data">Anthropic 数据团队加 skill 后，eval 准确率从最高 21% 升到 95% 以上</a>，一个月不维护又掉到约 65%，所以 skill 和数据模型同 PR 修改。<a href="#e-github-built-internal-data-analytics-agent">GitHub 让各数据 owner 给分析 agent 补上下文，改动先过 eval</a>。<a href="#e-microsoft-hr-frontier-tuning-agents">微软 HR 把老手的判断写成评分标准，agent 完成率从 13% 升到 87%</a>。<a href="#e-microsoft-boosting-product-manager-productivity">微软 PM 团队报告不准时先修源数据</a>。（多个组织）</li><li><strong>对外发送和改业务系统记录，都要人批准。</strong><a href="#e-anthropic-anthropic-s-business-development-team">Anthropic BDR 的 agent 只能附证据提议改 CRM，人批准才生效</a>，驳回要记原因。财务上，<a href="#e-anthropic-anthropic-s-finance-team-uses">Anthropic 让 Claude 核对董事会材料</a>，<a href="#e-openai-building-ai-native-finance-function">OpenAI 让 AI 出初稿</a>，签字都归人。反例是<a href="#e-anthropic-anthropic-field-marketer-uses-claude">Anthropic 一位市场人员后来取消了发送前审批</a>，AI 实验室以外的组织要先算清错发的代价。（多个组织）</li><li><strong>把人的每次纠正写下来，让它一直有效。</strong><a href="#e-anthropic-anthropic-field-marketer-uses-claude">Anthropic 一位市场人员试点第一周就把反馈写成 9 条显式规则</a>，比如「绝不编造 URL」。<a href="#e-anthropic-anthropic-employees-use-claude-tag">Anthropic 法务让 Claude 先初审、律师只复核被标记的项</a>，每周再让 Claude 按律师反馈提议改指令，批准后才生效。<a href="#e-meta-organizational-second-brain-building-ai">Meta 把专家的修正先过 eval、回归测试和 PR 评审，再并入知识文件</a>。（多个组织）</li><li><strong>先挑窄而重复的任务做。</strong><a href="#e-anthropic-best-practices-getting-started-claude">Anthropic 增长营销负责人给了五条挑选标准</a>：有多个输入、产出一个文件、会反复做、知道好结果长什么样、中间是枯燥的汇编和对账。<a href="#e-github-github-legal-team-used-copilot">GitHub 法务从分诊一类通知起步，把方法写成仓库里的纯文本指令</a>。<a href="#e-openai-building-ai-native-finance-function">OpenAI 财务办黑客松，一线员工带问题来，技术人员陪着做</a>。（多个组织）</li><li><strong>个人工具验证过再进团队共享库，并要有人负责。</strong><a href="#e-anthropic-anthropic-s-business-development-team">Anthropic BDR 团队的 skill 先个人验证，再升进团队 plugin</a>。<a href="#e-anthropic-one-anthropic-seller-rebuilt-his">Anthropic 一名销售的工具成了新人默认装的 plugin，他也转成专职 GTM 架构师</a>，但「约 80% 销售在用」没定义怎么算在用。<a href="#e-microsoft-boosting-product-manager-productivity">微软 PM 团队发现大家重复造 agent，改推可复用的 skill</a>。（多个组织）</li><li><strong>agent 的权限和运维，要按生产系统管。</strong><a href="#e-anthropic-anthropic-bdr-japan-runs-his">Anthropic 日本 BDR 集中托管凭证，agent 各拿最小权限，改指令留版本</a>。<a href="#e-anthropic-self-service-data-analytics-slack">Anthropic 数据 agent 只读治理过的数据、看不到 PII，查询都标上提问人</a>。<a href="#e-github-marketing-ops-as-code-automating">GitHub 市场一个定时任务没告警，静默坏了五天</a>。<a href="#e-microsoft-bpo-digital-workers-cloud-pc">微软给数字员工独立身份，能建单不能删</a>，规模化前先定开通、成本分摊和退役。（多个组织）</li><li><strong>这一类的效果数字几乎都是个人自估，且出自厂商的推广系列。</strong><a href="#e-anthropic-anthropic-s-marketing-operations-team">Anthropic 市场运营说「两天缩到两小时」</a>，<a href="#e-anthropic-anthropic-bdr-japan-runs-his">日本 BDR 说省了约 60 小时</a>。<a href="#e-anthropic-anthropic-s-sales-team-rebuilt">Anthropic 购买 agent 的「转化 2 倍」，对照组是客户自己选的</a>。<a href="#e-microsoft-bpo-digital-workers-cloud-pc">微软业务运营的「人工接触减少 75%」也没说怎么数</a>。做法可以学，效果要拿自己的基线重测。（厂商自报）</li></ol></section>
-<h2 class="entries-h">// 来源（新的在前）</h2>
+<section class="synthesis narrow"><h2 data-tts="ca953836842a80d7">// 目前能学到的</h2><ol><li><strong>准确率靠补上下文和做验证，换更强的模型解决不了。</strong><a href="#e-anthropic-anthropic-enables-self-service-data">Anthropic 数据团队加 skill 后，eval 准确率从最高 21% 升到 95% 以上</a>，一个月不维护又掉到约 65%，所以 skill 和数据模型同 PR 修改。<a href="#e-github-built-internal-data-analytics-agent">GitHub 让各数据 owner 给分析 agent 补上下文，改动先过 eval</a>。<a href="#e-microsoft-hr-frontier-tuning-agents">微软 HR 把老手的判断写成评分标准，agent 完成率从 13% 升到 87%</a>。<a href="#e-microsoft-boosting-product-manager-productivity">微软 PM 团队报告不准时先修源数据</a>。（多个组织）</li><li><strong>对外发送和改业务系统记录，都要人批准。</strong><a href="#e-anthropic-anthropic-s-business-development-team">Anthropic BDR 的 agent 只能附证据提议改 CRM，人批准才生效</a>，驳回要记原因。财务上，<a href="#e-anthropic-anthropic-s-finance-team-uses">Anthropic 让 Claude 核对董事会材料</a>，<a href="#e-openai-building-ai-native-finance-function">OpenAI 让 AI 出初稿</a>，签字都归人。反例是<a href="#e-anthropic-anthropic-field-marketer-uses-claude">Anthropic 一位市场人员后来取消了发送前审批</a>，AI 实验室以外的组织要先算清错发的代价。（多个组织）</li><li><strong>把人的每次纠正写下来，让它一直有效。</strong><a href="#e-anthropic-anthropic-field-marketer-uses-claude">Anthropic 一位市场人员试点第一周就把反馈写成 9 条显式规则</a>，比如「绝不编造 URL」。<a href="#e-anthropic-anthropic-employees-use-claude-tag">Anthropic 法务让 Claude 先初审、律师只复核被标记的项</a>，每周再让 Claude 按律师反馈提议改指令，批准后才生效。<a href="#e-meta-organizational-second-brain-building-ai">Meta 把专家的修正先过 eval、回归测试和 PR 评审，再并入知识文件</a>。（多个组织）</li><li><strong>先挑窄而重复的任务做。</strong><a href="#e-anthropic-best-practices-getting-started-claude">Anthropic 增长营销负责人给了五条挑选标准</a>：有多个输入、产出一个文件、会反复做、知道好结果长什么样、中间是枯燥的汇编和对账。<a href="#e-github-github-legal-team-used-copilot">GitHub 法务从分诊一类通知起步，把方法写成仓库里的纯文本指令</a>。<a href="#e-openai-building-ai-native-finance-function">OpenAI 财务办黑客松，一线员工带问题来，技术人员陪着做</a>。（多个组织）</li><li><strong>个人工具验证过再进团队共享库，并要有人负责。</strong><a href="#e-anthropic-anthropic-s-business-development-team">Anthropic BDR 团队的 skill 先个人验证，再升进团队 plugin</a>。<a href="#e-anthropic-one-anthropic-seller-rebuilt-his">Anthropic 一名销售的工具成了新人默认装的 plugin，他也转成专职 GTM 架构师</a>，但「约 80% 销售在用」没定义怎么算在用。<a href="#e-microsoft-boosting-product-manager-productivity">微软 PM 团队发现大家重复造 agent，改推可复用的 skill</a>。（多个组织）</li><li><strong>agent 的权限和运维，要按生产系统管。</strong><a href="#e-anthropic-anthropic-bdr-japan-runs-his">Anthropic 日本 BDR 集中托管凭证，agent 各拿最小权限，改指令留版本</a>。<a href="#e-anthropic-self-service-data-analytics-slack">Anthropic 数据 agent 只读治理过的数据、看不到 PII，查询都标上提问人</a>。<a href="#e-github-marketing-ops-as-code-automating">GitHub 市场一个定时任务没告警，静默坏了五天</a>。<a href="#e-microsoft-bpo-digital-workers-cloud-pc">微软给数字员工独立身份，能建单不能删</a>，规模化前先定开通、成本分摊和退役。（多个组织）</li><li><strong>这一类的效果数字几乎都是个人自估，且出自厂商的推广系列。</strong><a href="#e-anthropic-anthropic-s-marketing-operations-team">Anthropic 市场运营说「两天缩到两小时」</a>，<a href="#e-anthropic-anthropic-bdr-japan-runs-his">日本 BDR 说省了约 60 小时</a>。<a href="#e-anthropic-anthropic-s-sales-team-rebuilt">Anthropic 购买 agent 的「转化 2 倍」，对照组是客户自己选的</a>。<a href="#e-microsoft-bpo-digital-workers-cloud-pc">微软业务运营的「人工接触减少 75%」也没说怎么数</a>。做法可以学，效果要拿自己的基线重测。（厂商自报）</li></ol></section>
+<h2 class="entries-h" data-tts="49ade17fa97d24bd">// 来源（新的在前）</h2>
 <div class="grid">
 <article class="entry-item" id="e-microsoft-hr-frontier-tuning-agents">
-<h3>微软 HR 把老手的判断写成评分标准，agent 完成率从 13% 升到 87%</h3>
+<h3 data-tts="ca3650de94bc38ae">微软 HR 把老手的判断写成评分标准，agent 完成率从 13% 升到 87%</h3>
 <div class="meta"><span class="org">Microsoft</span>2026-12-03 · <a class="src" href="https://www.microsoft.com/insidetrack/blog/tuning-ai-agents-for-complex-hr-work-at-microsoft/" target="_blank">Tuning AI agents for complex HR work at Microsoft</a></div>
 <div class="so"><b>能借鉴的：</b>先挑有老手、能把流程讲清楚的业务。让业务专家定义什么算做好，写成评分标准和样例。工程团队负责集成、权限和隐私。上线前在仿真数据里故意埋错，确认 agent 会在该停的地方停下或求助。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -83,7 +84,7 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>出自微软 Customer Zero 系列，Frontier Tuning 是微软在推的能力，利益相关。只是一个 HR 团队的经验。员工转岗的说法没有人数。</div></details>
 <p class="also">也见 <a href="org-roles-topic2.html#e-microsoft-hr-frontier-tuning-agents">组织与角色</a></p></article>
 <article class="entry-item" id="e-microsoft-bpo-digital-workers-cloud-pc">
-<h3>微软业务运营上数字员工前先简化流程，最难的是开通、计费和生命周期</h3>
+<h3 data-tts="1f77927ddd782c4a">微软业务运营上数字员工前先简化流程，最难的是开通、计费和生命周期</h3>
 <div class="meta"><span class="org">Microsoft</span>2026-11-17 · <a class="src" href="https://www.microsoft.com/insidetrack/blog/when-digital-workers-need-a-computer-how-were-using-windows-365-for-agents-at-microsoft/" target="_blank">When digital workers need a computer: How we’re using Windows 365 for Agents at Microsoft</a></div>
 <div class="so"><b>能借鉴的：</b>先理顺量大、摩擦多的流程，别自动化坏流程。能用 API 或确定性自动化就不点界面，必须点界面时才给 agent 受管电脑。agent 一开始就要有独立身份和能建不能删的权限，不复制员工账号。规模化前和 FinOps 定好 owner、开通、监控、成本分摊和退役。例外转给人时，说清做了什么、卡在哪、下一步是什么。前提是 IT 能给 agent 发身份和设备，有审计记录。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -92,7 +93,7 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>厂商自报的 Customer Zero 帖，在推 Windows 365 for Agents 等产品，多是产品经理引语。仅一个单元试点，仍在分阶段推广，数字口径不清还混入未来目标。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="agent-ops-topic5.html#e-microsoft-bpo-digital-workers-cloud-pc">Agent 运维与编排</a></p></article>
 <article class="entry-item" id="e-anthropic-anthropic-bdr-japan-runs-his">
-<h3>Anthropic 日本 BDR 把工作拆给 5 个单职责 agent</h3>
+<h3 data-tts="4dd8eba062fba37e">Anthropic 日本 BDR 把工作拆给 5 个单职责 agent</h3>
 <div class="meta"><span class="org">Anthropic</span>2026-10-16 · <a class="src" href="https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day" target="_blank">How an Anthropic BDR in Japan runs his day with Claude Managed Agents</a></div>
 <div class="so"><b>能借鉴的：</b>一个 agent 只管一件事，共享记忆让一次纠正对所有 agent 生效。凭证集中托管、按职责授权、能一键撤销。只有 owner 能改指令，改动留版本，试验不碰已部署版本。按判断难度配模型和 effort。前提是有托管 agent 平台或同等的调度、版本和密钥管理。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -101,17 +102,16 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>员工自述加产品推广，Managed Agents 和 Claude Tag 都还是 beta。省时是估算，单人个案，没有报告出错或客户投诉的情况。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="agent-ops-topic5.html#e-anthropic-anthropic-bdr-japan-runs-his">Agent 运维与编排</a></p></article>
 <article class="entry-item" id="e-microsoft-boosting-product-manager-productivity">
-<h3>微软 PM 团队：报告不准先修源数据，重复造 agent 就改推共享 skill</h3>
+<h3 data-tts="66845f7c10a3da9e">微软 PM 团队：报告不准先修源数据，重复造 agent 就改推共享 skill</h3>
 <div class="meta"><span class="org">Microsoft</span>2026-10-08 · <a class="src" href="https://www.microsoft.com/insidetrack/blog/boosting-product-manager-productivity-at-microsoft-with-ai/" target="_blank">Boosting product manager productivity at Microsoft with AI</a></div>
 <div class="so"><b>能借鉴的：</b>AI 报告不准时，先修源数据和流程，再用另一个 agent 守数据质量。鼓励个人实验后会有人重复造轮子，要尽早建立 skill 的共享和治理。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
 <p>Microsoft Digital 基础设施工程服务团队的 PM 用 AI 做持续规划：AI 汇总上月完成的 scenario，按战略优先级生成给领导的报告和看板。早期报告不准，团队没把它当 AI 问题，而是改报告逻辑、提高源数据质量。他们还做了一个「数据卫生」agent，持续检查 Azure DevOps 里的数据缺口，提醒大家补上。推广时用短视频教非技术 PM 自建 agent。后来好几个人造了差不多的 agent，团队就改推可复用的 skill。</p>
-
 <div class="cold"><b>冷水：</b>定性案例，宣传稿。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="org-roles-topic2.html#e-microsoft-boosting-product-manager-productivity">组织与角色</a></p></article>
 <article class="entry-item" id="e-anthropic-anthropic-s-sales-team-rebuilt">
-<h3>Anthropic 购买 agent：工程管代码，销售改 prompt，可回滚</h3>
-<div class="meta"><span class="org">Anthropic</span>2026-09-30 · <a class="src" href="https://claude.com/resources/articles/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents" target="_blank">How Anthropic&#x27;s sales team rebuilt inbound with Claude Managed Agents</a></div>
+<h3 data-tts="07fb024924fc690e">Anthropic 购买 agent：工程管代码，销售改 prompt，可回滚</h3>
+<div class="meta"><span class="org">Anthropic</span>2026-09-30 · <a class="src" href="https://claude.com/resources/articles/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents" target="_blank">How Anthropic's sales team rebuilt inbound with Claude Managed Agents</a></div>
 <div class="so"><b>能借鉴的：</b>面向客户的 agent 可以这样分工：工程管代码，业务专家直接改 prompt，先 staging 再上线，版本可回滚。prompt 给目标不给规则。每次转人工的原因都当产品改进信号。前提是有托管 agent 平台或同等的会话和版本管理，对外话术合规可审计。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
 <p>Anthropic 每月数万条入站销售请求，BDR 忙不过来，就用 Managed Agents 做了「购买 agent」，放在联系页、定价页和产品里，客户可选 agent 或真人。它答价格、安全和合规问题，推荐方案和席位，再直接结账、带完整对话转人工或简答。一名工程师几周做出初版。工程管代码，销售和内容负责人在 Console 改 system prompt，先 staging 再上线，改动有版本可回滚。转人工都附原因，用来改进自助产品，销售转去做早期客户教育和线下活动。</p>
@@ -119,7 +119,7 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>自家产品 Managed Agents 的案例，带推广目的，转化数据有选择偏差。客户买的是 Anthropic 自己的产品，问答知识天然齐全。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="org-roles-topic2.html#e-anthropic-anthropic-s-sales-team-rebuilt">组织与角色</a></p></article>
 <article class="entry-item" id="e-github-marketing-ops-as-code-automating">
-<h3>GitHub 市场把活动运营写成代码，定时任务却因没告警静默坏了五天</h3>
+<h3 data-tts="fb6e4d03ec972121">GitHub 市场把活动运营写成代码，定时任务却因没告警静默坏了五天</h3>
 <div class="meta"><span class="org">GitHub</span>2026-09-11 · <a class="src" href="https://github.blog/ai-and-ml/github-copilot/marketing-ops-as-code-automating-events-from-planning-to-follow-up-on-github/" target="_blank">Marketing ops as code: Automating events from planning to follow-up on GitHub</a></div>
 <div class="so"><b>能借鉴的：</b>非工程团队可以照搬这套：运行手册写成 AGENTS.md 或 SKILL.md，Issue 当工作单元，标签当触发器，先用 DRY_RUN 演练，所有改动走 PR 评审。定时自动化一定要加失败告警。前提是所用工具有 API 或 CLI。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -128,7 +128,7 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>作者以前是工程师，上手门槛比一般市场人员低。个人叙述，在推广 Copilot。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 </article>
 <article class="entry-item" id="e-meta-organizational-second-brain-building-ai">
-<h3>Meta 把合规专家的判断写成可评审文件，修正过 eval 和回归测试后长期生效</h3>
+<h3 data-tts="4b4af0fb9bb8ffa9">Meta 把合规专家的判断写成可评审文件，修正过 eval 和回归测试后长期生效</h3>
 <div class="meta"><span class="org">Meta</span>2026-09-02 · <a class="src" href="https://engineering.fb.com/2026/09/02/ml-applications/organizational-second-brain-ai-learns-from-experts/" target="_blank">An Organizational Second Brain: Building an AI That Learns From Experts</a></div>
 <div class="so"><b>能借鉴的：</b>法务、合规、安全评审这类靠专家知识的非工程职能可以照搬：把专家判断写成能 diff、能评审的文本文件，每次修改都用 eval 和回归集把关，让专家的修正永久生效。前提是领域知识以文字为主，专家愿意在检查点参与。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -137,7 +137,7 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>只有一个领域、六周的结果，缺少量化细节，也没说是哪个合规领域。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="agent-ops-topic5.html#e-meta-organizational-second-brain-building-ai">Agent 运维与编排</a></p></article>
 <article class="entry-item" id="e-anthropic-anthropic-employees-use-claude-tag">
-<h3>Anthropic 法务让 Claude 初审营销物料，律师只复核被标记的项</h3>
+<h3 data-tts="53bd1acac9b111ed">Anthropic 法务让 Claude 初审营销物料，律师只复核被标记的项</h3>
 <div class="meta"><span class="org">Anthropic</span>2026-08-28 · <a class="src" href="https://claude.com/resources/articles/how-anthropic-employees-use-claude-tag" target="_blank">How Anthropic employees use Claude Tag</a></div>
 <div class="so"><b>能借鉴的：</b>法务和合规可以分两层：AI 初审，律师只复核被标记的项。定期把律师反馈变成 agent 指令，每次更新要人批准。让 agent 分开标注「已核实」和「自己推断」，检索汇总任务默认加一轮自查。前提是 Slack 和知识库按频道授权，敏感频道能拒绝访问。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -146,7 +146,7 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>产品推广文，发在 Claude Tag 公测期，示意图是生成的。案例经过挑选，没有错误或漏审数据。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="quality-safety-topic6.html#e-anthropic-anthropic-employees-use-claude-tag">质量与安全</a></p></article>
 <article class="entry-item" id="e-anthropic-anthropic-field-marketer-uses-claude">
-<h3>Anthropic 市场人员先 10 人试点、反馈都写成规则，再推给全体销售</h3>
+<h3 data-tts="772f267b8f664089">Anthropic 市场人员先 10 人试点、反馈都写成规则，再推给全体销售</h3>
 <div class="meta"><span class="org">Anthropic</span>2026-08-24 · <a class="src" href="https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep" target="_blank">How an Anthropic field marketer uses Claude Code to send weekly personalized updates to every sales rep</a></div>
 <div class="so"><b>能借鉴的：</b>用内部 hackathon 给非工程团队腾出改造时间，先做参与者认真投入的小规模试点。每条用户反馈都写成显式规则，尤其是防编造的硬约束。多人维护后，给 prompt 加版本并放进 Git。注意作者后来取消了发送前审批，实验室以外的组织要先算清错发的代价。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -155,7 +155,7 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>员工自述加产品推广，截图是合成数据，效果指标只有一个单次轶事。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="adoption-playbook-topic4.html#e-anthropic-anthropic-field-marketer-uses-claude">推广打法</a></p></article>
 <article class="entry-item" id="e-anthropic-self-service-data-analytics-slack">
-<h3>Anthropic 数据 agent 进 Slack 前先定权限：只读、不见 PII</h3>
+<h3 data-tts="d614c14376a9b26e">Anthropic 数据 agent 进 Slack 前先定权限：只读、不见 PII</h3>
 <div class="meta"><span class="org">Anthropic</span>2026-08-13 · <a class="src" href="https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions" target="_blank">Self-service data analytics in Slack: how Anthropic deploys Claude Tag for ad-hoc questions</a></div>
 <div class="so"><b>能借鉴的：</b>在 Slack 上数据 agent 的顺序：先定服务账号权限，即只读治理过的数据、隐藏 PII 列、按频道授权。再保证 skill 是最新版，第一天就记结构化日志，然后接知识索引，最后按真实问题补分析 skill。前提是有语义层或数据目录和列级权限。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -164,7 +164,7 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>推广自家产品 Claude Tag，当时在公测。示例对话是虚构重现的，覆盖率只有一个频道的数据，没有线上准确率。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="quality-safety-topic6.html#e-anthropic-self-service-data-analytics-slack">质量与安全</a></p></article>
 <article class="entry-item" id="e-openai-building-ai-native-finance-function">
-<h3>OpenAI CFO 推行「AI 出初稿、人签字」，算价值时计入审核返工</h3>
+<h3 data-tts="7e38831f01bb9ac0">OpenAI CFO 推行「AI 出初稿、人签字」，算价值时计入审核返工</h3>
 <div class="meta"><span class="org">OpenAI</span>2026-08-10 · <a class="src" href="https://openai.com/index/building-an-ai-native-finance-function/" target="_blank">What building an AI-native finance function taught me</a></div>
 <div class="so"><b>能借鉴的：</b>办黑客松，让一线带问题来，技术人员陪着做。从一个高价值决策倒推流程。评估 AI 价值时，把审核和返工成本算进去。文中说「tokenmaxxing 已经过时」，要像管可变成本一样，用预算、路由和审批阈值管 AI 开销。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -173,8 +173,8 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>CFO 署名的观点文章，偏方法论，缺内部效果数据。讲的多是「还在建设」的目标，少有已实现的结果。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="adoption-playbook-topic4.html#e-openai-building-ai-native-finance-function">推广打法</a></p></article>
 <article class="entry-item" id="e-anthropic-anthropic-s-business-development-team">
-<h3>Anthropic BDR 先建知识库再上 agent，改 CRM 要等人批准</h3>
-<div class="meta"><span class="org">Anthropic</span>2026-08-07 · <a class="src" href="https://claude.com/resources/articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale" target="_blank">How Anthropic&#x27;s business development team uses Claude to run inbound and outbound at scale</a></div>
+<h3 data-tts="066da6525b0bce2c">Anthropic BDR 先建知识库再上 agent，改 CRM 要等人批准</h3>
+<div class="meta"><span class="org">Anthropic</span>2026-08-07 · <a class="src" href="https://claude.com/resources/articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale" target="_blank">How Anthropic's business development team uses Claude to run inbound and outbound at scale</a></div>
 <div class="so"><b>能借鉴的：</b>先建知识库，再建工作流。所有对外发送都留人把关。agent 改 CRM 这类系统记录要走「提议、附证据、人批准」，并记下驳回原因。skill 先由个人验证，再进团队共享库。前提是 CRM、邮件和通话记录都有连接器和审批机制。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
 <p>Anthropic BDR 团队把入站和外呼流程搬进 Claude Cowork，维护一份问答知识库，由 Claude 起草、持续标出可能过期处。每小时运行的收件箱 skill 按知识库和每人的文风起草回信，人改过再发。另一个 skill 对照 Gmail 和 Gong 通话记录，提议更新 Salesforce 的商机阶段，人批准才改，驳回要记原因。夜间 skill 研究整批账户，出简报、评分和外呼打法，通话转写按需求挖掘手册打分做辅导。常用 skill 验证后进团队 plugin。</p>
@@ -182,7 +182,7 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>员工自述加产品推广，文末导向 webinar。截图是合成数据，没有量化效果，只是流程描述。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 </article>
 <article class="entry-item" id="e-github-github-legal-team-used-copilot">
-<h3>GitHub 法务的非工程师把工作方法写成仓库里的纯文本指令，自建了合同起草工具</h3>
+<h3 data-tts="cde7a11486a5df4c">GitHub 法务的非工程师把工作方法写成仓库里的纯文本指令，自建了合同起草工具</h3>
 <div class="meta"><span class="org">GitHub</span>2026-08-04 · <a class="src" href="https://github.blog/ai-and-ml/github-copilot/how-the-github-legal-team-used-copilot-cli-to-streamline-their-workflows/" target="_blank">How the GitHub legal team used Copilot CLI to streamline their workflows</a></div>
 <div class="so"><b>能借鉴的：</b>非工程部门可以这样落地：把方法、标准和输出格式写成仓库里的纯文本 skill 或指令，用版本控制管起来，敏感资料放在有访问控制的环境里。先从一个窄问题做起，比如分诊某一类通知，再往外扩。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -191,16 +191,15 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>产品推广文，个人叙述。GitHub 员工比一般法务团队更熟悉这些工具。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 </article>
 <article class="entry-item" id="e-anthropic-product-designer-who-built-claude">
-<h3>工程变快后设计成了瓶颈，Anthropic 设计师改用 HTML 原型</h3>
+<h3 data-tts="c2e00d80cd08124e">工程变快后设计成了瓶颈，Anthropic 设计师改用 HTML 原型</h3>
 <div class="meta"><span class="org">Anthropic</span>2026-07-24 · <a class="src" href="https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them" target="_blank">How the product designer who built Claude Design uses it to explore ideas before building them</a></div>
 <div class="so"><b>能借鉴的：</b>工程提速后，设计和产品会成为新瓶颈。给设计师能直接做出可交互 HTML 原型的工具，把品牌和设计系统写成 AI 能用的上下文。评审重点前移到早期构思和对齐。前提是设计系统资产能被 AI 使用。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
 <p>2025 年秋，他是 Claude Code for VS Code 唯一的设计师，配两名工程师。工程师用 agent 写码后交付快了很多，设计成了瓶颈。他让 Claude 直接输出 HTML 设计，并把 Anthropic 的品牌规范写进 prompt。这个内部原型被其他设计师拿去做交互原型，后来立项成了 Claude Design。他建议先想清楚再提示，一次要 10 个方案再混合，最后一步手改。他认为模型写生产代码越强，工作重心越前移到想法、对齐和早期反馈。</p>
-
 <div class="cold"><b>冷水：</b>产品作者本人讲述，推广自家的 Claude Design beta。个人经验，没有对比数据。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="org-roles-topic2.html#e-anthropic-product-designer-who-built-claude">组织与角色</a></p></article>
 <article class="entry-item" id="e-openai-codex-became-collaborator-openai-s">
-<h3>OpenAI 创意岗用 Codex 一天出 50 个广告方向，人挑最强 10 个</h3>
+<h3 data-tts="f10f9f3941b37be3">OpenAI 创意岗用 Codex 一天出 50 个广告方向，人挑最强 10 个</h3>
 <div class="meta"><span class="org">OpenAI</span>2026-07-16 · <a class="src" href="https://openai.com/index/codex-collaborator-creative-team/" target="_blank">How Codex became a collaborator for OpenAI’s creative team</a></div>
 <div class="so"><b>能借鉴的：</b>非工程岗位可以从这一步起步：把完整的项目资料给 agent，让它造小工具或原型。让 agent 把可选方案铺得更开，人负责筛选和拍板。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -209,8 +208,8 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>单个员工的故事，带营销性质。创意岗位即使在实验室内部也算早期采用者。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 </article>
 <article class="entry-item" id="e-anthropic-anthropic-s-marketing-operations-team">
-<h3>Anthropic 市场运营用专职 skill 搭活动，由全新 agent 验收</h3>
-<div class="meta"><span class="org">Anthropic</span>2026-07-08 · <a class="src" href="https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds" target="_blank">How Anthropic&#x27;s marketing operations team uses Claude Cowork to automate reporting and campaign builds</a></div>
+<h3 data-tts="e9cfd0f348378e55">Anthropic 市场运营用专职 skill 搭活动，由全新 agent 验收</h3>
+<div class="meta"><span class="org">Anthropic</span>2026-07-08 · <a class="src" href="https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds" target="_blank">How Anthropic's marketing operations team uses Claude Cowork to automate reporting and campaign builds</a></div>
 <div class="so"><b>能借鉴的：</b>可直接照搬：dispatcher 只分派不干活，专职 skill 各自迭代，由不带上下文的独立 agent 做端到端验收。每次会话后把纠正写回 skill，最先做核对数字来源的校对 skill。前提是营销和 CRM 系统有可写连接器，并保留人的最终审核。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
 <p>Anthropic 市场运营团队每周日晚让 Claude 读上周复盘、会议纪要、Slack 和数仓，周一交出指标表和建议重点，人定叙事后它再扩写。「校对 skill」逐个核对数字的来源，对不上就报告，不猜。活动搭建先填需求表单，每小时运行的 dispatcher skill 把活分给 5 个专职 skill。做完后，一个不带上下文的新 agent 真去提交测试报名、查确认邮件来验收，最后人再审。另有「manager」agent 复盘失败的运行，把改进写回 skill。</p>
@@ -218,7 +217,7 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>员工自述加产品推广，截图是演示数据。没有披露失败率或返工量，Anthropic 内部的连接器和权限设置可能比一般企业宽松。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="agent-ops-topic5.html#e-anthropic-anthropic-s-marketing-operations-team">Agent 运维与编排</a></p></article>
 <article class="entry-item" id="e-openai-agents-are-transforming-work">
-<h3>OpenAI 用 token 迁往 Codex 的比例，看组织是否从问答转向委派</h3>
+<h3 data-tts="9d2f1bc2f38379e9">OpenAI 用 token 迁往 Codex 的比例，看组织是否从问答转向委派</h3>
 <div class="meta"><span class="org">OpenAI</span>2026-06-25 · <a class="src" href="https://openai.com/index/how-agents-are-transforming-work/" target="_blank">How agents are transforming work</a></div>
 <div class="so"><b>能借鉴的：</b>按部门追踪用量从 chat 工具迁到 agent 工具的比例。同时看重度用户的并行 agent 时长，以及非技术岗做技术活的比例。用这些判断组织是否从问答转向委派。前提是有统一的 AI 工具网关或日志。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -227,7 +226,7 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>OpenAI 员工可以无限制使用自家最新产品，成本几乎不构成约束。token 份额容易被少数重度用户和长任务放大。文章带有产品宣传目的。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="measurement-topic3.html#e-openai-agents-are-transforming-work">度量与证据</a></p></article>
 <article class="entry-item" id="e-meta-privacy-aware-infrastructure-ai-native">
-<h3>Meta 隐私分类先用规则：LLM 只处理新情况，稳定结论蒸馏成人审规则</h3>
+<h3 data-tts="4f1e2688e2688d82">Meta 隐私分类先用规则：LLM 只处理新情况，稳定结论蒸馏成人审规则</h3>
 <div class="meta"><span class="org">Meta</span>2026-06-25 · <a class="src" href="https://engineering.fb.com/2026/06/25/security/privacy-aware-infrastructure-in-the-ai-native-era-an-asset-classification-case-study/" target="_blank">Privacy-Aware Infrastructure in the AI-Native Era: An Asset Classification Case Study</a></div>
 <div class="so"><b>能借鉴的：</b>用 AI 做合规、治理类判断时，让 LLM 负责探索和冷启动，把稳定的结论蒸馏成可审计的确定性规则。评估集必须独立于被优化的系统。前提是有人工审核过的标签集和规则发布流程。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -236,7 +235,7 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>这是 AI 用在生产系统里，不是员工工作方式的变化，场景是 Meta 的隐私合规。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="quality-safety-topic6.html#e-meta-privacy-aware-infrastructure-ai-native">质量与安全</a></p></article>
 <article class="entry-item" id="e-github-built-internal-data-analytics-agent">
-<h3>GitHub 分析 agent 的关键是多方共建的上下文层，改动先过 eval</h3>
+<h3 data-tts="01baf1ab34312611">GitHub 分析 agent 的关键是多方共建的上下文层，改动先过 eval</h3>
 <div class="meta"><span class="org">GitHub</span>2026-06-19 · <a class="src" href="https://github.blog/ai-and-ml/github-copilot/how-we-built-an-internal-data-analytics-agent/" target="_blank">How we built an internal data analytics agent</a></div>
 <div class="so"><b>能借鉴的：</b>自助数据分析 agent 的关键是上下文层，不是模型。让各数据 owner 用文档贡献语义和规则，每次上下文改动都要过 eval 才能合并。这能明显减轻数据团队的答疑负担。前提是数仓分层清楚，指标定义有 owner。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -245,8 +244,8 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>GitHub 是微软子公司，文中在推广 Copilot 云 agent 和 MCP。效果数据有限。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="agent-ops-topic5.html#e-github-built-internal-data-analytics-agent">Agent 运维与编排</a></p></article>
 <article class="entry-item" id="e-anthropic-one-anthropic-seller-rebuilt-his">
-<h3>Anthropic 一名不会写代码的销售自建工具被全组采用，转岗 GTM 架构师</h3>
-<div class="meta"><span class="org">Anthropic</span>2026-06-05 · <a class="src" href="https://claude.com/resources/articles/how-anthropic-uses-claude-gtm-engineering" target="_blank">How one Anthropic seller rebuilt his team&#x27;s workflows with Claude Code</a></div>
+<h3 data-tts="bca5cf98049eca3f">Anthropic 一名不会写代码的销售自建工具被全组采用，转岗 GTM 架构师</h3>
+<div class="meta"><span class="org">Anthropic</span>2026-06-05 · <a class="src" href="https://claude.com/resources/articles/how-anthropic-uses-claude-gtm-engineering" target="_blank">How one Anthropic seller rebuilt his team's workflows with Claude Code</a></div>
 <div class="so"><b>能借鉴的：</b>在业务团队里设一个内嵌的 AI 工具 PM 或架构师，让一线痛点直接变成用 Claude 做的工具。工具统一打包成 plugin 分发，并设为新人入职的默认配置。前提是 CRM、邮件等系统有受控的连接器，并由工程团队兜底业务人员所写工具的安全和维护。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
 <p>一名没有编程背景的 Anthropic 销售用 Claude Code 做了 Gmail 回信草稿工具 CLAFTS，约 4,300 行代码几乎全由 Claude 写。在 Slack 分享后 24 小时内，销售组织里就有人用上了。他随后转成 GTM 架构师，专门用 Claude 解决销售流程的问题。工具用 skill 加 MCP 连接器打包成 Cowork 的 Sales plugin，新人第一天就能装上 20 多个连 Salesforce、Gong 等系统的 skill。</p>
@@ -254,16 +253,16 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>员工故事加产品营销，出自「How Anthropic uses Claude」系列，有幸存者偏差。产品文档每 1–2 天更新、员工熟悉 Claude，条件比一般企业好。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="org-roles-topic2.html#e-anthropic-one-anthropic-seller-rebuilt-his">组织与角色</a></p></article>
 <article class="entry-item" id="e-anthropic-anthropic-enables-self-service-data">
-<h3>Anthropic 数据团队：准确率是上下文问题，加 skill 后超过 95%</h3>
+<h3 data-tts="8bca8c4a34ba128d">Anthropic 数据团队：准确率是上下文问题，加 skill 后超过 95%</h3>
 <div class="meta"><span class="org">Anthropic</span>2026-06-03 · <a class="src" href="https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude" target="_blank">How Anthropic enables self-service data analytics with Claude</a></div>
 <div class="so"><b>能借鉴的：</b>起步只要少数标准数据集、几十条离线 eval 和一个只做路由的薄 skill。skill 和数据模型同 PR 改，用 CI 和评审 hook 强制同步。按域过准确率门槛再开放，用户纠正自动转成 PR 和 eval。前提是已有语义层、元数据和 owner，指标定义由人维护，交给 LLM 生成在 eval 上是净负。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
 <p>Anthropic 数据团队把大部分业务分析查询交给 Claude，认为准确率难在上下文和验证，而不在写 SQL。他们把数据收敛到少数几个严格治理的标准数据集，skill 规定先查语义层。skill 文档和数据模型同仓，改报表模型不改 skill 会被评审 hook 拦下。eval 结果按 skill 版本、git SHA 和模型 ID 存进仓库，每次改 skill 都做单变量对比。每个业务域的离线 eval 要过门槛，最初约 90%，才能上线。线上有专门挑错的复核 sub-agent，还有定时 agent 把频道里的纠正自动变成给域 owner 的 PR。给管理层的结论必须人签字。</p>
-<div class="nums"><ul><li><q>At Anthropic, 95% of business analytics queries are automated via Claude, with ~95% accuracy in aggregate.</q></li><li><q>Without skills, Claude’s ability to answer analytics questions accurately didn’t exceed 21% on our evals.</q></li><li><q>Adding skills gets these numbers consistently above 95% in aggregate and regularly around 99% in certain domains.</q></li><li><q>We watched our offline accuracy drift from ~95% at launch to ~65% over a month before we treated this as an engineering problem.</q></li><li><q>Roughly 90% of our data-model PRs now include a skill change in the same diff.</q></li><li><q>Gate launches per domain: A domain owner can&#x27;t announce the agent to their stakeholders until their slice of the eval set clears some threshold (we initially used ~90%).</q></li><li><q>Accuracy moved by less than a point in either direction.</q></li><li><q>About 80% of the time, yes.</q></li><li><q>Adversarial review: we’ve found that employing a Claude skill to aggressively challenge all underlying assumptions on a potential final answer increased accuracy by 6% within our eval set, but at the cost of 32% more tokens and 72% higher latency.</q></li></ul><span class="note">口径：「95% 查询自动化」的分母是业务分析查询，没给口径和时间窗。约 95% 准确率是离线 eval 结果，作者说它不代表线上，静默错误也还没可靠解法。21%→95% 是同一 eval 集有无 skill 的对比，65% 是一个月不维护后的离线结果。90% 是数据模型 PR 同时改 skill 的占比，6%/32%/72% 是对抗复核增加的准确率、token 和延迟。</span></div>
+<div class="nums"><ul><li><q>At Anthropic, 95% of business analytics queries are automated via Claude, with ~95% accuracy in aggregate.</q></li><li><q>Without skills, Claude’s ability to answer analytics questions accurately didn’t exceed 21% on our evals.</q></li><li><q>Adding skills gets these numbers consistently above 95% in aggregate and regularly around 99% in certain domains.</q></li><li><q>We watched our offline accuracy drift from ~95% at launch to ~65% over a month before we treated this as an engineering problem.</q></li><li><q>Roughly 90% of our data-model PRs now include a skill change in the same diff.</q></li><li><q>Gate launches per domain: A domain owner can't announce the agent to their stakeholders until their slice of the eval set clears some threshold (we initially used ~90%).</q></li><li><q>Accuracy moved by less than a point in either direction.</q></li><li><q>About 80% of the time, yes.</q></li><li><q>Adversarial review: we’ve found that employing a Claude skill to aggressively challenge all underlying assumptions on a potential final answer increased accuracy by 6% within our eval set, but at the cost of 32% more tokens and 72% higher latency.</q></li></ul><span class="note">口径：「95% 查询自动化」的分母是业务分析查询，没给口径和时间窗。约 95% 准确率是离线 eval 结果，作者说它不代表线上，静默错误也还没可靠解法。21%→95% 是同一 eval 集有无 skill 的对比，65% 是一个月不维护后的离线结果。90% 是数据模型 PR 同时改 skill 的占比，6%/32%/72% 是对抗复核增加的准确率、token 和延迟。</span></div>
 <div class="cold"><b>冷水：</b>准确率是自建 eval 测的，覆盖面未知。Anthropic 内部的数据规模和业务复杂度与一般企业不同，文章也在推广 Claude Code 和 skill。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="quality-safety-topic6.html#e-anthropic-anthropic-enables-self-service-data">质量与安全</a></p></article>
 <article class="entry-item" id="e-anthropic-best-practices-getting-started-claude">
-<h3>Anthropic 增长营销负责人用五条标准判断任务能否交给 agent</h3>
+<h3 data-tts="3737a7ceddd6b3e9">Anthropic 增长营销负责人用五条标准判断任务能否交给 agent</h3>
 <div class="meta"><span class="org">Anthropic</span>2026-06-03 · <a class="src" href="https://claude.com/resources/articles/best-practices-for-getting-started-with-claude-cowork" target="_blank">Best practices for getting started with Claude Cowork</a></div>
 <div class="so"><b>能借鉴的：</b>非工程团队挑第一批交给 agent 的任务时，可以直接用这五条标准。用定时任务加连接器取代手工导出和粘贴，是风险低的起点。前提是广告和分析平台有可用的连接器，且审核要求允许 agent 读邮件和 Slack。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -272,8 +271,8 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>员工自述，同时推广产品和 webinar。这是个人效率故事，不代表团队层面。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="adoption-playbook-topic4.html#e-anthropic-best-practices-getting-started-claude">推广打法</a></p></article>
 <article class="entry-item" id="e-anthropic-anthropic-s-finance-team-uses">
-<h3>Anthropic 财务让 Claude 核对董事会材料的数字和叙述，签字归人</h3>
-<div class="meta"><span class="org">Anthropic</span>2026-05-22 · <a class="src" href="https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers" target="_blank">How Anthropic&#x27;s finance team uses Claude to shape the narrative behind the numbers</a></div>
+<h3 data-tts="b658e91ea7aa48cc">Anthropic 财务让 Claude 核对董事会材料的数字和叙述，签字归人</h3>
+<div class="meta"><span class="org">Anthropic</span>2026-05-22 · <a class="src" href="https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers" target="_blank">How Anthropic's finance team uses Claude to shape the narrative behind the numbers</a></div>
 <div class="so"><b>能借鉴的：</b>财务团队可以照搬这种分工：AI 负责一致性核对和对账，人负责叙事判断。把数字和叙述是否对得上、月度差异初稿这类高频复核交给 agent，每类受众单独维护一份项目上下文。前提是有可信的唯一数据源，产出仍要人签字。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
 <p>Anthropic 财务与战略团队的一名成员用 Claude Cowork 核对季度董事会 deck：每个数字和说法都要对上唯一数据源，再以董事视角找矛盾。Cowork 还按上月口吻起草月度差异分析，Claude for Excel 跨表追查模型问题，不同受众各用一个 project 和 memory。CFO 组织里，分析师自建预测 dashboard，每天 7 点在 Slack 收到营收摘要。会计出总账、明细账和银行对账初稿，企业发展每天筛 3–4 个并购标的，税务和资金问题的回答带原始出处。</p>
@@ -281,7 +280,7 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>员工自述，同时推广 Cowork、Claude for Excel 和金融 plugin。没有披露错误率或审计结论，公开的财务流程细节也有限。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 </article>
 <article class="entry-item" id="e-anthropic-anthropic-sales-leader-uses-claude">
-<h3>Anthropic 销售负责人先小样本校准评分，再一夜给 4,000 个账户打分</h3>
+<h3 data-tts="78f5da08cd86dbf8">Anthropic 销售负责人先小样本校准评分，再一夜给 4,000 个账户打分</h3>
 <div class="meta"><span class="org">Anthropic</span>2026-05-20 · <a class="src" href="https://claude.com/resources/articles/how-an-anthropic-sales-leader-uses-claude-cowork-to-run-a-4-000-account-book" target="_blank">How an Anthropic sales leader uses Claude Cowork to run a 4,000-account book</a></div>
 <div class="so"><b>能借鉴的：</b>把重复的会前准备和周报做成定时运行的 skill，管理层要的格式直接写进 skill。一直没人有空做的大分析，比如账户打分、市场规模测算，做成夜间批处理，先在小样本上校准评分标准再全量跑。前提是 CRM 和数仓有 agent 能用的连接器，并管好权限。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -290,7 +289,7 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>员工自述，带推广目的，文末导向 webinar 和 Sales plugin。单一角色个案，没有质量评估。Anthropic 员工对自家工具更熟，数据接入也远好于一般企业。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 </article>
 <article class="entry-item" id="e-microsoft-copilots-coworkers-ai-agents-are">
-<h3>Azure 网络运维 agent 包下跨厂商的跟进和验证，高风险或有歧义才交给人</h3>
+<h3 data-tts="d0c2f67c95c32d51">Azure 网络运维 agent 包下跨厂商的跟进和验证，高风险或有歧义才交给人</h3>
 <div class="meta"><span class="org">Microsoft</span>2026-05-15 · <a class="src" href="https://techcommunity.microsoft.com/blog/appsonazureblog/from-copilots-to-coworkers-how-ai-agents-are-transforming-azure-networking-opera/4519850" target="_blank">From Copilots to Coworkers: How AI Agents Are Transforming Azure Networking Operations</a></div>
 <div class="so"><b>能借鉴的：</b>先用对话式助手攒信任，再让 agent 接手跨团队、跨厂商的跟进、验证和重试。agent 要在大家已经在用的渠道里干活。尽早定好按风险分级的权限和人工审批点，用「agent 独立完成的流程占比」来衡量。</div>
 <details><summary>做了什么 · 原句数字 · 冷水</summary>
@@ -299,7 +298,7 @@ footer{text-align:center;padding:48px 0 10px;font-size:0.8rem;color:#5d6b77;font
 <div class="cold"><b>冷水：</b>出自 Microsoft「Customer Zero」营销系列，数字是最好情况。场景是运维，不是软件开发。</div><p class="upd">更新于 2026-11-29: 按读者反馈改写为更易读的表述，事实和数字未变。</p></details>
 <p class="also">也见 <a href="agent-ops-topic5.html#e-microsoft-copilots-coworkers-ai-agents-are">Agent 运维与编排</a></p></article>
 </div>
-<section class="log narrow"><h2>// 本页变更</h2><ul><li><span class="d">2026-12-03</span>新增 <a href="#e-microsoft-hr-frontier-tuning-agents">微软 HR 把老手的判断写成评分标准，agent 完成率从 13% 升到 87%</a>：新增：微软 HR 把老手判断写成评分标准调 agent，完成率 13% 到 87%；non-eng 第 1 条 synthesis 加入此证据</li><li><span class="d">2026-11-29</span>修改 <a href="#e-microsoft-copilots-coworkers-ai-agents-are">Azure 网络运维 agent 包下跨厂商的跟进和验证，高风险或有歧义才交给人</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-openai-agents-are-transforming-work">OpenAI 用 token 迁往 Codex 的比例，看组织是否从问答转向委派</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-sales-leader-uses-claude">Anthropic 销售负责人先小样本校准评分，再一夜给 4,000 个账户打分</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-s-finance-team-uses">Anthropic 财务让 Claude 核对董事会材料的数字和叙述，签字归人</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-enables-self-service-data">Anthropic 数据团队：准确率是上下文问题，加 skill 后超过 95%</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-best-practices-getting-started-claude">Anthropic 增长营销负责人用五条标准判断任务能否交给 agent</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-one-anthropic-seller-rebuilt-his">Anthropic 一名不会写代码的销售自建工具被全组采用，转岗 GTM 架构师</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-github-built-internal-data-analytics-agent">GitHub 分析 agent 的关键是多方共建的上下文层，改动先过 eval</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-s-marketing-operations-team">Anthropic 市场运营用专职 skill 搭活动，由全新 agent 验收</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-openai-codex-became-collaborator-openai-s">OpenAI 创意岗用 Codex 一天出 50 个广告方向，人挑最强 10 个</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-github-github-legal-team-used-copilot">GitHub 法务的非工程师把工作方法写成仓库里的纯文本指令，自建了合同起草工具</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-s-business-development-team">Anthropic BDR 先建知识库再上 agent，改 CRM 要等人批准</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-openai-building-ai-native-finance-function">OpenAI CFO 推行「AI 出初稿、人签字」，算价值时计入审核返工</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-self-service-data-analytics-slack">Anthropic 数据 agent 进 Slack 前先定权限：只读、不见 PII</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-field-marketer-uses-claude">Anthropic 市场人员先 10 人试点、反馈都写成规则，再推给全体销售</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-employees-use-claude-tag">Anthropic 法务让 Claude 初审营销物料，律师只复核被标记的项</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-meta-organizational-second-brain-building-ai">Meta 把合规专家的判断写成可评审文件，修正过 eval 和回归测试后长期生效</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-github-marketing-ops-as-code-automating">GitHub 市场把活动运营写成代码，定时任务却因没告警静默坏了五天</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-s-sales-team-rebuilt">Anthropic 购买 agent：工程管代码，销售改 prompt，可回滚</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-bdr-japan-runs-his">Anthropic 日本 BDR 把工作拆给 5 个单职责 agent</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-microsoft-bpo-digital-workers-cloud-pc">微软业务运营上数字员工前先简化流程，最难的是开通、计费和生命周期</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-product-designer-who-built-claude">工程变快后设计成了瓶颈，Anthropic 设计师改用 HTML 原型</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-microsoft-boosting-product-manager-productivity">微软 PM 团队：报告不准先修源数据，重复造 agent 就改推共享 skill</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-meta-privacy-aware-infrastructure-ai-native">Meta 隐私分类先用规则：LLM 只处理新情况，稳定结论蒸馏成人审规则</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-17</span>新增 <a href="#e-microsoft-bpo-digital-workers-cloud-pc">微软业务运营上数字员工前先简化流程，最难的是开通、计费和生命周期</a>：微软业务运营数字员工（先简化流程、agent 独立身份与按职能最小授权、生命周期与计费）；非工程职能 synthesis 第 6、7 条补引用</li><li><span class="d">2026-11-12</span>新增 <a href="#e-microsoft-copilots-coworkers-ai-agents-are">Azure 网络运维 agent 包下跨厂商的跟进和验证，高风险或有歧义才交给人</a>：回填：过去半年</li><li><span class="d">2026-11-12</span>新增 <a href="#e-anthropic-anthropic-sales-leader-uses-claude">Anthropic 销售负责人先小样本校准评分，再一夜给 4,000 个账户打分</a>：回填：过去半年</li><li><span class="d">2026-11-12</span>新增 <a href="#e-anthropic-anthropic-s-finance-team-uses">Anthropic 财务让 Claude 核对董事会材料的数字和叙述，签字归人</a>：回填：过去半年</li><li><span class="d">2026-11-12</span>新增 <a href="#e-anthropic-anthropic-enables-self-service-data">Anthropic 数据团队：准确率是上下文问题，加 skill 后超过 95%</a>：回填：过去半年</li></ul></section>
+<section class="log narrow"><h2 data-tts="67ca08005626b5cf">// 本页变更</h2><ul><li><span class="d">2026-12-03</span>新增 <a href="#e-microsoft-hr-frontier-tuning-agents">微软 HR 把老手的判断写成评分标准，agent 完成率从 13% 升到 87%</a>：新增：微软 HR 把老手判断写成评分标准调 agent，完成率 13% 到 87%；non-eng 第 1 条 synthesis 加入此证据</li><li><span class="d">2026-11-29</span>修改 <a href="#e-microsoft-copilots-coworkers-ai-agents-are">Azure 网络运维 agent 包下跨厂商的跟进和验证，高风险或有歧义才交给人</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-openai-agents-are-transforming-work">OpenAI 用 token 迁往 Codex 的比例，看组织是否从问答转向委派</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-sales-leader-uses-claude">Anthropic 销售负责人先小样本校准评分，再一夜给 4,000 个账户打分</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-s-finance-team-uses">Anthropic 财务让 Claude 核对董事会材料的数字和叙述，签字归人</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-enables-self-service-data">Anthropic 数据团队：准确率是上下文问题，加 skill 后超过 95%</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-best-practices-getting-started-claude">Anthropic 增长营销负责人用五条标准判断任务能否交给 agent</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-one-anthropic-seller-rebuilt-his">Anthropic 一名不会写代码的销售自建工具被全组采用，转岗 GTM 架构师</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-github-built-internal-data-analytics-agent">GitHub 分析 agent 的关键是多方共建的上下文层，改动先过 eval</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-s-marketing-operations-team">Anthropic 市场运营用专职 skill 搭活动，由全新 agent 验收</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-openai-codex-became-collaborator-openai-s">OpenAI 创意岗用 Codex 一天出 50 个广告方向，人挑最强 10 个</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-github-github-legal-team-used-copilot">GitHub 法务的非工程师把工作方法写成仓库里的纯文本指令，自建了合同起草工具</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-s-business-development-team">Anthropic BDR 先建知识库再上 agent，改 CRM 要等人批准</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-openai-building-ai-native-finance-function">OpenAI CFO 推行「AI 出初稿、人签字」，算价值时计入审核返工</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-self-service-data-analytics-slack">Anthropic 数据 agent 进 Slack 前先定权限：只读、不见 PII</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-field-marketer-uses-claude">Anthropic 市场人员先 10 人试点、反馈都写成规则，再推给全体销售</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-employees-use-claude-tag">Anthropic 法务让 Claude 初审营销物料，律师只复核被标记的项</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-meta-organizational-second-brain-building-ai">Meta 把合规专家的判断写成可评审文件，修正过 eval 和回归测试后长期生效</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-github-marketing-ops-as-code-automating">GitHub 市场把活动运营写成代码，定时任务却因没告警静默坏了五天</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-s-sales-team-rebuilt">Anthropic 购买 agent：工程管代码，销售改 prompt，可回滚</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-anthropic-bdr-japan-runs-his">Anthropic 日本 BDR 把工作拆给 5 个单职责 agent</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-microsoft-bpo-digital-workers-cloud-pc">微软业务运营上数字员工前先简化流程，最难的是开通、计费和生命周期</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-anthropic-product-designer-who-built-claude">工程变快后设计成了瓶颈，Anthropic 设计师改用 HTML 原型</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-microsoft-boosting-product-manager-productivity">微软 PM 团队：报告不准先修源数据，重复造 agent 就改推共享 skill</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-29</span>修改 <a href="#e-meta-privacy-aware-infrastructure-ai-native">Meta 隐私分类先用规则：LLM 只处理新情况，稳定结论蒸馏成人审规则</a>：按读者反馈改写为易读表述（短句、先结论、解释术语），事实和数字未变；所在类别 synthesis 同步改写</li><li><span class="d">2026-11-17</span>新增 <a href="#e-microsoft-bpo-digital-workers-cloud-pc">微软业务运营上数字员工前先简化流程，最难的是开通、计费和生命周期</a>：微软业务运营数字员工（先简化流程、agent 独立身份与按职能最小授权、生命周期与计费）；非工程职能 synthesis 第 6、7 条补引用</li><li><span class="d">2026-11-12</span>新增 <a href="#e-microsoft-copilots-coworkers-ai-agents-are">Azure 网络运维 agent 包下跨厂商的跟进和验证，高风险或有歧义才交给人</a>：回填：过去半年</li><li><span class="d">2026-11-12</span>新增 <a href="#e-anthropic-anthropic-sales-leader-uses-claude">Anthropic 销售负责人先小样本校准评分，再一夜给 4,000 个账户打分</a>：回填：过去半年</li><li><span class="d">2026-11-12</span>新增 <a href="#e-anthropic-anthropic-s-finance-team-uses">Anthropic 财务让 Claude 核对董事会材料的数字和叙述，签字归人</a>：回填：过去半年</li><li><span class="d">2026-11-12</span>新增 <a href="#e-anthropic-anthropic-enables-self-service-data">Anthropic 数据团队：准确率是上下文问题，加 skill 后超过 95%</a>：回填：过去半年</li></ul></section>
 <footer>BigCat · AI-native 转型笔记 · <a href="index.html">← 全部类别</a></footer>
 </div>
 <script>function o(){var e=location.hash&&document.getElementById(location.hash.slice(1));if(e){var d=e.querySelector("details");if(d)d.open=true}}addEventListener("hashchange",o);o()</script>
