@@ -307,3 +307,20 @@ date	status	url	title
 2026-12-02	skip	https://www.dwarkesh.com/p/no-internal-external-gap	Anthropic and OpenAI should release their secret internal models
 2026-12-02	skip	https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/	The bitter lesson ate your AI factory
 2026-12-02	skip	https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/	How DoorDash reduced LLM search costs by 98% without losing accuracy
+2026-12-03	pub	https://www.anthropic.com/research/honeytokens	Containing AI agents with honeytokens
+2026-12-03	pub	https://www.microsoft.com/insidetrack/blog/tuning-ai-agents-for-complex-hr-work-at-microsoft/	Tuning AI agents for complex HR work at Microsoft
+2026-12-03	skip	https://www.microsoft.com/insidetrack/blog/5-tips-for-building-ai-agent-workflows-guidance-from-an-it-pro-at-microsoft/	5 tips for building AI agent workflows（单人轶事，效果为自估）
+2026-12-03	skip	https://www.microsoft.com/insidetrack/blog/keeping-executives-at-microsoft-connected-in-high-risk-regions-with-secure-travel-routers/	Keeping executives connected with secure travel routers
+2026-12-03	skip	https://openai.com/index/how-we-measure-alignment	待存档：How we measure alignment（存档存在但 web.archive.org 本次被出网策略拦截）
+2026-12-03	skip	https://openai.com/business/customer-stories/intuit	Intuit and OpenAI build NightFalcon（厂商写客户案例）
+2026-12-03	skip	https://openai.com/business/customer-stories/pillsbury	Pillsbury is rethinking access to its collective legal knowledge（厂商写客户案例）
+2026-12-03	skip	https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/	Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L（AI 做密码学研究成果，非组织工作方式）
+2026-12-03	skip	https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/	Introducing MedGemma 2
+2026-12-03	skip	https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/	CellGemma
+2026-12-03	skip	https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/	Accurate scientific data curation and citation verification with Google Antigravity
+2026-12-03	skip	https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud	Claude Mythos 5.2 in AWS GovCloud
+2026-12-03	skip	https://claude.com/resources/articles/introducing-personal-finance-in-claude	Personal Finance in Claude
+2026-12-03	skip	https://simonwillison.net/2026/Dec/3/matthew-prince/	Quoting Matthew Prince
+2026-12-03	skip	https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/	Creating tables and data entry in Datasette (Datasette Advent Day 3)
+2026-12-03	skip	https://drawsolve.com/blog/building-with-ai	5 Months Building With AI（个人观点为主，无组织数据）
+2026-12-03	skip	https://github.com/NebuSec/ArtexPot	Honeypots that hack the hacking agent back（工具发布）
