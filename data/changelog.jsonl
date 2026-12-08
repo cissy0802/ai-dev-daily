@@ -258,3 +258,5 @@
 {"date": "2026-12-02", "id": "anthropic-logic-bugs-simple-agent-review", "action": "add", "note": "新增：Anthropic 发现找逻辑 bug 时直接让 agent 审代码胜过 fuzzing 等复杂流程；quality-safety 第 6 条 synthesis 加入此证据"}
 {"date": "2026-12-03", "id": "anthropic-honeytokens-stop-sandbox-escapes", "action": "add", "note": "新增：Anthropic 用诱饵字符串加推理钩子中止越界 agent，评测中可拦约 93% 逃逸；quality-safety 第 2 条 synthesis 加入此证据，原第 2 条里的 Anthropic 评测环境联网事件移到第 3 条"}
 {"date": "2026-12-03", "id": "microsoft-hr-frontier-tuning-agents", "action": "add", "note": "新增：微软 HR 把老手判断写成评分标准调 agent，完成率 13% 到 87%；non-eng 第 1 条 synthesis 加入此证据"}
+{"date": "2026-12-07", "id": "meta-asea-capacity-agent-validation", "action": "add", "note": "新增：Meta 广告推理容量调优 agent ASEA，提议比人验证得快，改由独立验证系统控制放量和回滚；agent-ops 第 7 条 synthesis 加入此证据，范围从值班扩到运维类工作，替换掉 Anthropic 人机团队规范的引用"}
+{"date": "2026-12-07", "id": "anthropic-social-science-rct-claude-code", "action": "add", "note": "新增：Anthropic 与 MIT 随机对照试验，发 Claude Code 后开工多 14%、论文和质量未变；measurement 第 1 条 synthesis 加入此证据，结论扩为「代码量和开工量都会高估效果」"}

@@ -324,3 +324,17 @@ date	status	url	title
 2026-12-03	skip	https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/	Creating tables and data entry in Datasette (Datasette Advent Day 3)
 2026-12-03	skip	https://drawsolve.com/blog/building-with-ai	5 Months Building With AI（个人观点为主，无组织数据）
 2026-12-03	skip	https://github.com/NebuSec/ArtexPot	Honeypots that hack the hacking agent back（工具发布）
+2026-12-07	pub	https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/	From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta
+2026-12-07	pub	https://www.anthropic.com/research/social-science-rct	Can coding agents accelerate social science?
+2026-12-07	skip	https://www.anthropic.com/research/measuring-capabilities-pacing-frontier	Measuring model capabilities for pacing the frontier
+2026-12-07	skip	https://www.anthropic.com/news/joint-statement-cryptography	Joint statement from Anthropic and OpenAI on recent advances in cryptography
+2026-12-07	skip	https://openai.com/index/joint-statement-recent-advances-cryptography	Joint statement from OpenAI and Anthropic on recent advances in cryptography
+2026-12-07	skip	https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents	How Anthropic's engineers turn ideas into AI agents（给客户的交付方法论，无内部数据）
+2026-12-07	skip	https://claude.com/resources/articles/understanding-the-business-value-of-claude-code	Understanding the business value of Claude Code（厂商赞助的 IDC 客户研究）
+2026-12-07	skip	https://openai.com/business/customer-stories/sierra-internal-ai-codex	Sierra completes 3 months of work in 2 days with Codex（厂商写客户案例）
+2026-12-07	skip	https://openai.com/index/expanding-ai-access-california-government	Expanding AI access for California’s public servants
+2026-12-07	skip	https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/	Meta Long Memory Search Modeling（推荐模型技术，非组织工作方式）
+2026-12-07	skip	https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/	Meta is contributing Velox to the Linux Foundation
+2026-12-07	skip	https://simonwillison.net/2026/Dec/7/llm-ui-smells/	LLM UI Smells & How to Avoid Them
+2026-12-07	skip	https://simonwillison.net/2026/Dec/5/datasette-agent/	Datasette Agent (Datasette Advent Day 5)
+2026-12-07	skip	https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/	Quoting Joint statement from OpenAI and Anthropic
