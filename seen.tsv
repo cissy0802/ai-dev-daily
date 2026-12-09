@@ -338,3 +338,17 @@ date	status	url	title
 2026-12-07	skip	https://simonwillison.net/2026/Dec/7/llm-ui-smells/	LLM UI Smells & How to Avoid Them
 2026-12-07	skip	https://simonwillison.net/2026/Dec/5/datasette-agent/	Datasette Agent (Datasette Advent Day 5)
 2026-12-07	skip	https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/	Quoting Joint statement from OpenAI and Anthropic
+2026-12-08	pub	https://claude.dev/blog/our-prs-doubled-every-45-days/	Our PRs doubled every 45 days. Here's how code review kept up.
+2026-12-08	skip	https://claude.dev/blog/unhobbling-agent-harnesses/	Unhobbling agent harnesses（给客户的 harness 指南，玩具基准；FLT 数据已收录）
+2026-12-08	skip	https://openai.com/index/vulnerability-response-with-ai	待存档：Scaling a coordinated response to critical vulnerabilities（存档存在但 web.archive.org 本次被出网策略拦截）
+2026-12-08	skip	https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex	Perplexity builds and secures AI search with Codex and Daybreak（厂商写客户案例）
+2026-12-08	skip	https://openai.com/index/millennium-expands-openai-access	Millennium expands access to OpenAI models and expertise
+2026-12-08	skip	https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data	A new dwarf planet, hidden in public data
+2026-12-08	skip	https://claude.com/resources/articles/claude-tag-generally-available-in-slack	Claude Tag is now generally available in Slack
+2026-12-08	skip	https://claude.com/resources/articles/workload-authorization-grant	Workload Authorization Grant: an open standard for secure agent access
+2026-12-08	skip	https://claude.com/resources/articles/intuit-quickbooks-in-claude	Bringing QuickBooks Financial Platform into Claude
+2026-12-08	skip	https://simonwillison.net/2026/Dec/8/anthropic/	Quoting Anthropic（使用政策更新）
+2026-12-08	skip	https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/	Copilot Fusion（产品发布）
+2026-12-08	skip	https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/	Local LLM development is here?（个人单任务模型对比）
+2026-12-08	skip	https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end	On Donald Knuth's lecture（二手转述）
+2026-12-08	skip	https://openrouter.ai/state-of-ai/2026	State of AI, 2026（市场用量统计）
