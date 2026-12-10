@@ -352,3 +352,15 @@ date	status	url	title
 2026-12-08	skip	https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/	Local LLM development is here?（个人单任务模型对比）
 2026-12-08	skip	https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end	On Donald Knuth's lecture（二手转述）
 2026-12-08	skip	https://openrouter.ai/state-of-ai/2026	State of AI, 2026（市场用量统计）
+2026-12-09	pub	https://www.anthropic.com/research/multi-agent-governance	The political economy of multi-agent governance
+2026-12-09	skip	https://claude.com/resources/articles/async-tools	Keep agents working while they wait for tools（产品发布）
+2026-12-09	skip	https://claude.com/resources/articles/explore-artifacts	Explore artifacts your coworkers share（产品发布）
+2026-12-09	skip	https://claude.com/resources/articles/microsoft-purview-sensitivity-labels	Microsoft Purview sensitivity labels in Claude（产品发布）
+2026-12-09	skip	https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/	Foundry hosted agents: run coding harnesses like OpenCode and Pi（产品功能）
+2026-12-09	skip	https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/	Battery life engineering for AI glasses（硬件工程，非 AI 工作方式）
+2026-12-09	skip	https://openai.com/index/violence-interventions-in-chatgpt	OpenAI and Moonshot partner to introduce earlier interventions（产品安全政策）
+2026-12-09	skip	https://openai.com/index/mazda-openai-automotive-design-astra	How Mazda and OpenAI are rethinking automotive design with Astra（厂商写客户案例）
+2026-12-09	skip	https://openai.com/index/how-much-water-and-electricity-does-ai-use	How much water and electricity does AI use?
+2026-12-09	skip	https://simonwillison.net/2026/Dec/9/running-local-llms/	Running local LLMs like Qwen inside Datasette（工具功能）
+2026-12-09	skip	https://simonwillison.net/2026/Dec/7/llm/	The LLM CLI tool with reasoning（工具发布）
+2026-12-09	skip	https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges	Kimi K3.1 Pro performs comparably to Claude Mythos 5（benchmark）
