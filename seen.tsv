@@ -364,3 +364,21 @@ date	status	url	title
 2026-12-09	skip	https://simonwillison.net/2026/Dec/9/running-local-llms/	Running local LLMs like Qwen inside Datasette（工具功能）
 2026-12-09	skip	https://simonwillison.net/2026/Dec/7/llm/	The LLM CLI tool with reasoning（工具发布）
 2026-12-09	skip	https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges	Kimi K3.1 Pro performs comparably to Claude Mythos 5（benchmark）
+2026-12-10	pub	https://www.microsoft.com/insidetrack/blog/rethinking-e-commerce-how-microsoft-is-reimagining-the-buying-journey-with-ai-agents/	Rethinking e-commerce: How Microsoft is reimagining the buying journey with AI agents
+2026-12-10	skip	https://claude.dev/blog/building-effective-agent-automations/	Building effective agent automations（2026-10-08 发布，给开发者的参考实现）
+2026-12-10	skip	https://claude.dev/blog/claude-code-in-the-cloud/	Claude Code in the cloud（2026-10-06 发布，产品使用指南）
+2026-12-10	skip	https://www.anthropic.com/research/agents-judgment-calls	How AI agents shape experts' judgment calls（2026-10-27 发布，超出回看窗口）
+2026-12-10	skip	https://openai.com/index/investing-in-san-francisco-housing	Investing in San Francisco
+2026-12-10	skip	https://openai.com/index/honoring-human-rights-defenders	Honoring human rights defenders
+2026-12-10	skip	https://openai.com/policies/au-privacy-information	Additional privacy information for Australian users
+2026-12-10	skip	https://openai.com/index/reconstructing-molecular-structures-with-ai	Reconstructing molecular structures with AI（科研应用）
+2026-12-10	skip	https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/	Oblivious HTTP at Meta（隐私工程，非 AI 工作方式）
+2026-12-10	skip	https://www.microsoft.com/insidetrack/blog/secure-at-sign-in-how-were-reimagining-device-onboarding-at-microsoft/	Secure at sign-in（设备开通，非 AI）
+2026-12-10	skip	https://www.microsoft.com/insidetrack/blog/transforming-manufacturing-it-at-microsoft-with-zero-trust-factory/	Zero Trust Factory（制造 IT 安全，非 AI）
+2026-12-10	skip	https://blog.github.com/security/update-on-the-may-2026-github-security-incident/	Update on the May 2026 GitHub security incident
+2026-12-10	skip	https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/	GitHub availability report: November 2026
+2026-12-10	skip	https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/	Flood forecasting pilot with the WMO（科研应用）
+2026-12-10	skip	https://simonwillison.net/2026/Dec/10/claude-model-4/	Quoting Claude Model 4（引用对齐研究）
+2026-12-10	skip	https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/	GitLab pushes a prompt injection to every instance（产品行为批评，非组织内部实践）
+2026-12-10	skip	https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot	Visualizing code helps a lot（个人工具推介）
+2026-12-10	skip	https://alignment.anthropic.com/2026/pretraining-misalignment/	Pretraining Data Can Play a Large Role in Misalignment（对齐研究）

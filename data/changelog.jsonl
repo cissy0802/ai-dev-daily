@@ -262,3 +262,4 @@
 {"date": "2026-12-07", "id": "anthropic-social-science-rct-claude-code", "action": "add", "note": "新增：Anthropic 与 MIT 随机对照试验，发 Claude Code 后开工多 14%、论文和质量未变；measurement 第 1 条 synthesis 加入此证据，结论扩为「代码量和开工量都会高估效果」"}
 {"date": "2026-12-08", "id": "anthropic-prs-doubled-approval-policy", "action": "add", "note": "新增：Anthropic 用模型按风险决定人审人数，96% 改动最多一人看、约三分之一无人审，回滚率降约三分之二；eng-process 第 2 条 synthesis 改用此证据，换掉 Claude Code 评审和 Anthropic 关键库两处引用"}
 {"date": "2026-12-09", "id": "anthropic-multi-agent-collective-failures", "action": "add", "note": "新增：Anthropic 内部多 agent 群体故障（抢光共享 GitHub 额度、规则越传越宽、重复执行）及模拟实验解法；agent-ops 第 5 条 synthesis 加入共享资源和唯一 owner，换掉 GitHub worktree 引用；第 6 条补上冲突证据：agent 沉淀的规则会失控，要有来源和过期，换掉 OpenAI 税务 agent 引用"}
+{"date": "2026-12-10", "id": "microsoft-marketing-buying-agent-quote-review", "action": "add", "note": "新增：微软市场部的购买 agent 起草报价、每份由人审，注册量多 16%、报价单平均 6.2 席位；non-eng 第 2 条 synthesis 加入此证据，换掉 OpenAI 财务引用；第 7 条加入其口径问题，换掉日本 BDR 引用"}
