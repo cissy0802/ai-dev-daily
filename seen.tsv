@@ -382,3 +382,16 @@ date	status	url	title
 2026-12-10	skip	https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/	GitLab pushes a prompt injection to every instance（产品行为批评，非组织内部实践）
 2026-12-10	skip	https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot	Visualizing code helps a lot（个人工具推介）
 2026-12-10	skip	https://alignment.anthropic.com/2026/pretraining-misalignment/	Pretraining Data Can Play a Large Role in Misalignment（对齐研究）
+2026-12-11	pub	https://www.anthropic.com/dec-2026-aird-risk-update	December 2026 AI R&D Risk Update
+2026-12-11	pub	https://www.anthropic.com/dec-2026-alignment-risk-update	December 2026 Alignment Risk Update
+2026-12-11	skip	https://www.anthropic.com/news/risk-report-updates	Updating the alignment and AI R&D risk assessments（公告页，正文见两份 PDF）
+2026-12-11	skip	https://www.anthropic.com/research/acceleration-in-ai-capabilities	Understanding the acceleration in AI capabilities（经济学预测模型）
+2026-12-11	skip	https://www.anthropic.com/research/your-thoughts-on-ai	Your thoughts on AI, 2026（公众调查）
+2026-12-11	skip	https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition	Giving defenders the advantage in the AI transition（给客户的安全建议）
+2026-12-11	skip	https://claude.com/resources/articles/claude-duet-waitlist-lifted	Work has a new rhythm with Claude Duet（产品发布）
+2026-12-11	skip	https://www.anthropic.com/news/claude-frontier-academy	Claude Frontier Academy（培训项目，合作方引言）
+2026-12-11	skip	https://openai.com/index/introducing-gpt-6-3-astra	待存档 Introducing GPT-6.3 Astra（存档存在但本次连接失败，未读全文）
+2026-12-11	skip	https://openai.com/business/customer-stories/mozilla-firefox-security	How Mozilla used GPT-6 Cyber to find 146 Firefox bugs（厂商写客户案例）
+2026-12-11	skip	https://simonwillison.net/2026/Dec/11/gpt-63-astra/	GPT-6.3 Astra（模型发布笔记）
+2026-12-11	skip	https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding	Evaluating and tuning GPT-Live conversations（开发者教程）
+2026-12-11	skip	https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/	12 years of the GitHub Security Bug Bounty program（外部研究者提交量，非内部实践）

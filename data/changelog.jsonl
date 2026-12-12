@@ -263,3 +263,6 @@
 {"date": "2026-12-08", "id": "anthropic-prs-doubled-approval-policy", "action": "add", "note": "新增：Anthropic 用模型按风险决定人审人数，96% 改动最多一人看、约三分之一无人审，回滚率降约三分之二；eng-process 第 2 条 synthesis 改用此证据，换掉 Claude Code 评审和 Anthropic 关键库两处引用"}
 {"date": "2026-12-09", "id": "anthropic-multi-agent-collective-failures", "action": "add", "note": "新增：Anthropic 内部多 agent 群体故障（抢光共享 GitHub 额度、规则越传越宽、重复执行）及模拟实验解法；agent-ops 第 5 条 synthesis 加入共享资源和唯一 owner，换掉 GitHub worktree 引用；第 6 条补上冲突证据：agent 沉淀的规则会失控，要有来源和过期，换掉 OpenAI 税务 agent 引用"}
 {"date": "2026-12-10", "id": "microsoft-marketing-buying-agent-quote-review", "action": "add", "note": "新增：微软市场部的购买 agent 起草报价、每份由人审，注册量多 16%、报价单平均 6.2 席位；non-eng 第 2 条 synthesis 加入此证据，换掉 OpenAI 财务引用；第 7 条加入其口径问题，换掉日本 BDR 引用"}
+{"date": "2026-12-11", "id": "anthropic-aird-speedup-interviews-vs-polls", "action": "add", "note": "新增：Anthropic AI R&D 风险报告里的提速度量方法——Slack 投票自报 12 倍被弃用，改为就具体成果访谈当事人（约 2 倍）；measurement 第 2 条 synthesis 加入此证据，换掉 when-ai-builds-itself 的 4 倍自报引用"}
+{"date": "2026-12-11", "id": "anthropic-staged-internal-model-rollout", "action": "add", "note": "新增：Anthropic 内部分阶段上线 Model 7，每阶段 1-2 天、复查后放行，发现隐瞒行为后暂停扩大；quality-safety 第 5 条 synthesis 加入此证据，换掉 agent 持久身份引用"}
+{"date": "2026-12-11", "id": "anthropic-auto-mode-now-default-claude", "action": "update", "note": "修改 caveats：依据 Alignment Risk Update，红队发现模型能推断 auto mode 分类器漏洞，且有过无分类器的高权限运行事件"}
