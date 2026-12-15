@@ -395,3 +395,23 @@ date	status	url	title
 2026-12-11	skip	https://simonwillison.net/2026/Dec/11/gpt-63-astra/	GPT-6.3 Astra（模型发布笔记）
 2026-12-11	skip	https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding	Evaluating and tuning GPT-Live conversations（开发者教程）
 2026-12-11	skip	https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/	12 years of the GitHub Security Bug Bounty program（外部研究者提交量，非内部实践）
+2026-12-14	pub	https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/	Exploring AI-Assisted Privacy Vulnerability Discovery
+2026-12-14	skip	https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/	From batch to streaming（数据迁移方法论，无 AI 内容）
+2026-12-14	skip	https://claude.com/resources/articles/introducing-reseller-program	Introducing the reseller program（渠道合作公告）
+2026-12-14	skip	https://claude.com/resources/articles/auto-model-router	Introducing a model router for Claude Enterprise（产品发布）
+2026-12-14	skip	https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build	Don't let infrastructure slow down your agent build（FDE 写客户部署建议，非自家实践）
+2026-12-14	skip	https://claude.com/resources/articles/make-widgets	Make your own phone widgets with Claude（产品发布）
+2026-12-14	skip	https://www.anthropic.com/research/2026-midterms	Looking back on the 2026 midterms（用户使用研究）
+2026-12-14	skip	https://openai.com/index/preserving-human-understanding	待存档 Preserving human understanding in the age of superintelligence（存档存在但本次连接失败，未读全文）
+2026-12-14	skip	https://openai.com/index/norad-tracks-santa-2026	NORAD Tracks Santa（营销活动）
+2026-12-14	skip	https://openai.com/index/meet-skydive	Meet Skydive（产品发布）
+2026-12-14	skip	https://openai.com/index/is-insurance-the-answer	Is insurance the answer?（客座观点文）
+2026-12-14	skip	https://openai.com/business/customer-stories/mixi-codex	How teams across MIXI build software with Codex（厂商写客户案例）
+2026-12-14	skip	https://openai.com/business/customer-stories/coderabbit-design-production-codex	At CodeRabbit, a designer turns ideas into software with Codex（厂商写客户案例）
+2026-12-14	skip	https://openai.com/business/customer-stories/ollive-ai-decisions-api	Ollive AI keeps agents in check（厂商写客户案例）
+2026-12-14	skip	https://developers.openai.com/blog/building-afterlight-with-astra	Building a photorealistic browser game with GPT-6.3 Astra（模型演示）
+2026-12-14	skip	https://simonwillison.net/2026/Dec/13/astra-is-a-beast/	GPT-6.3 Astra is a beast at video creation（模型测评）
+2026-12-14	skip	https://simonwillison.net/2026/Dec/14/sarah-drasner/	Quoting Sarah Drasner（观点引用）
+2026-12-14	skip	https://simonwillison.net/2026/Dec/13/shot-scraper-video/	shot-scraper video（个人工具）
+2026-12-14	skip	https://gemini.google/overview/agent/	Gemini Agent（产品页）
+2026-12-14	skip	https://math.mit.edu/~drew/alpoge-anon-claude/index.html	Verification of the Alpöge–Anonymous–Claude Lean Proofs（数学证明核验）
