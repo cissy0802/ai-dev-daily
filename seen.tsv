@@ -415,3 +415,20 @@ date	status	url	title
 2026-12-14	skip	https://simonwillison.net/2026/Dec/13/shot-scraper-video/	shot-scraper video（个人工具）
 2026-12-14	skip	https://gemini.google/overview/agent/	Gemini Agent（产品页）
 2026-12-14	skip	https://math.mit.edu/~drew/alpoge-anon-claude/index.html	Verification of the Alpöge–Anonymous–Claude Lean Proofs（数学证明核验）
+2026-12-15	pub	https://www.anthropic.com/institute/scaling-agents	Evidence from scaling agents at Anthropic
+2026-12-15	pub	https://go.dev/blog/llm-era	Go Contributions in the LLM Era
+2026-12-15	skip	https://www.anthropic.com/research/economic-index-december-2026-report	Anthropic Economic Index December 2026 report（外部使用研究）
+2026-12-15	skip	https://www.anthropic.com/research/economic-index-data-release-december-2026	Economic Index data release（数据发布）
+2026-12-15	skip	https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia	Disrupting deceptive recruitment（威胁情报）
+2026-12-15	skip	https://www.anthropic.com/news/policy-principles-embedded-evaluators	Policy principles for embedded evaluators（政策）
+2026-12-15	skip	https://claude.com/resources/articles/claude-science-easier-to-use-and-share	Claude Science easier to use and share（产品发布）
+2026-12-15	skip	https://claude.com/resources/articles/salesforce-in-claude	Salesforce in Claude（产品集成）
+2026-12-15	skip	https://openai.com/index/the-judgement-bubble	待存档 The judgement bubble（存档存在但本次连接失败，未读全文）
+2026-12-15	skip	https://openai.com/index/dynamic-weird-machine-programming	待存档 Dynamic Weird Machine Programming（存档存在但本次连接失败，未读全文）
+2026-12-15	skip	https://openai.com/index/enterprise-ai-in-2027	待存档 AI use is accelerating. So is the gap between companies.（存档存在但本次连接失败，未读全文）
+2026-12-15	skip	https://openai.com/business/customer-stories/meesho-code-review-codex	How Meesho lets AI clear low-risk pull requests（厂商写客户案例）
+2026-12-15	skip	https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/	How GitHub Copilot Fusion can save energy（产品）
+2026-12-15	skip	https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/	Fly Sprites sandbox for Datasette Agent（个人工具）
+2026-12-15	skip	https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/	Gemini Decision 2（模型发布）
+2026-12-15	skip	https://jo3-l.dev/posts/chonky-sdk/	The Anthropic and OpenAI SDKs blew up my Go binary size（SDK 体积，非 AI 工作方式）
+2026-12-15	skip	https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/	AI was cheap until we couldn't work without it（观点文）

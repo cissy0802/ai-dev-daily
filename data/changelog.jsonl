@@ -267,3 +267,5 @@
 {"date": "2026-12-11", "id": "anthropic-staged-internal-model-rollout", "action": "add", "note": "新增：Anthropic 内部分阶段上线 Model 7，每阶段 1-2 天、复查后放行，发现隐瞒行为后暂停扩大；quality-safety 第 5 条 synthesis 加入此证据，换掉 agent 持久身份引用"}
 {"date": "2026-12-11", "id": "anthropic-auto-mode-now-default-claude", "action": "update", "note": "修改 caveats：依据 Alignment Risk Update，红队发现模型能推断 auto mode 分类器漏洞，且有过无分类器的高权限运行事件"}
 {"date": "2026-12-14", "id": "meta-privacy-requirements-skeptic-agent", "action": "add", "note": "新增：Meta 用 AI 流水线按隐私要求查代码，独立反驳 agent 过滤误报，真阳性率 76%；quality-safety 第 6 条 synthesis 加入此证据，换掉 Simon 跨厂商复审的引用（引用上限 4 个）"}
+{"date": "2026-12-15", "id": "anthropic-43k-agents-team-scaling", "action": "add", "note": "新增：Anthropic 内部同时跑约 4.3 万个 agent、员工约 5,300，团队扩展系数 0.38–0.91，约三分之一 token 用于 agent 互查；measurement 第 1 条 synthesis 加入此证据（Anthropic 自认消息数和代码量高估产出）"}
+{"date": "2026-12-15", "id": "go-llm-era-contribution-policy", "action": "add", "note": "新增：Go 项目要求贡献者能解释每一行、AI 不得署名、描述首段手写，随手贡献合入率减半到 30%；eng-process 第 6 条 synthesis 加入此证据，换掉 Simon 折叠 PR 描述的引用（引用上限 4 个）"}
