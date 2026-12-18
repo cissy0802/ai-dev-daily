@@ -432,3 +432,32 @@ date	status	url	title
 2026-12-15	skip	https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/	Gemini Decision 2（模型发布）
 2026-12-15	skip	https://jo3-l.dev/posts/chonky-sdk/	The Anthropic and OpenAI SDKs blew up my Go binary size（SDK 体积，非 AI 工作方式）
 2026-12-15	skip	https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/	AI was cheap until we couldn't work without it（观点文）
+2026-12-17	pub	https://www.microsoft.com/insidetrack/blog/deployment-by-default-governance-by-design-using-ai-to-speed-up-feature-releases-at-microsoft/	Deployment by default, governance by design: Using AI to speed up feature releases at Microsoft
+2026-12-17	pub	https://www.anthropic.com/conjectures	Claude Conjectures
+2026-12-17	skip	https://claude.dev/blog/rethinking-claude-code-best-practices/	Rethinking Claude Code best practices（用户配置指南；团队内部做法已在既有评审条目中）
+2026-12-17	skip	https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts	How the Claude Code team uses Artifacts（产品功能用法介绍，无内部数据）
+2026-12-17	skip	https://claude.com/resources/articles/how-teams-evaluate-new-models	How to evaluate new models: four best practices from six teams（厂商写客户案例）
+2026-12-17	skip	https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start	The path to an AI-native SDLC（给客户的建议，内部数据已收录）
+2026-12-17	skip	https://claude.com/resources/articles/talk-instead-of-type	Talk instead of type with Claude（产品发布）
+2026-12-17	skip	https://claude.com/resources/articles/how-t-mobile-uses-claude	How T-Mobile uses Claude（厂商写客户案例）
+2026-12-17	skip	https://www.microsoft.com/insidetrack/blog/security-by-default-expanding-how-were-using-baseline-security-mode-at-microsoft/	Security by default: Baseline Security Mode（安全配置，非 AI 工作方式）
+2026-12-17	skip	https://www.microsoft.com/insidetrack/blog/turning-network-traffic-into-actionable-security-intelligence-at-microsoft/	Turning network traffic into actionable security intelligence（网络安全运营）
+2026-12-17	skip	https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/	How to use evals to make GitHub Copilot more effective（产品教程）
+2026-12-17	skip	https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/	How GitHub Copilot Fusion picks a model（产品问答）
+2026-12-17	skip	https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/	A Framework for Anonymizing Unstructured Data（训练数据隐私处理，非 AI 工作方式）
+2026-12-17	skip	https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/	Building planetary resilience against disease outbreaks（研究）
+2026-12-17	skip	https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/	Google Research 2026 年度回顾（研究综述）
+2026-12-17	skip	https://openai.com/business/customer-stories/perfectted	PerfectTed is making AI everyone’s advantage（厂商写客户案例）
+2026-12-17	skip	https://openai.com/business/customer-stories/deutsche-telekom-iaw	How Deutsche Telekom turns conversation into connection（厂商写客户案例）
+2026-12-17	skip	https://openai.com/business/customer-stories/brex-daybreak-security-reviews	How Brex is testing Daybreak（厂商写客户案例）
+2026-12-17	skip	https://openai.com/index/global-post-election-report	待存档 Global post-election report（存档存在但本次连接失败，未读全文）
+2026-12-17	skip	https://simonwillison.net/2026/Dec/18/gilad-edelman/	Quoting Gilad Edelman（观点引用）
+2026-12-17	skip	https://simonwillison.net/2026/Dec/15/hn-50906511/	Ask HN: How do I stop getting dumber（Simon 的个人建议）
+2026-12-17	skip	https://simonwillison.net/2026/Dec/17/datasette-paper/	Datasette Paper（个人工具）
+2026-12-17	skip	https://simonwillison.net/2026/Dec/16/datasette-enrichments/	Datasette Enrichments（个人工具）
+2026-12-17	skip	https://news.ycombinator.com/item?id=50927814	Ask HN: I don't want your Claude output（吐槽帖，无一手数据）
+2026-12-17	skip	https://www.fast.ai/posts/2026-12-09-problem-finding/	AI undermines decades of research on effective problem solving（观点文）
+2026-12-17	skip	https://canarics.com/blog/google-suspended-our-gcp-project	Google suspended our whole GCP project（账号封禁事件，非 AI 工作方式）
+2026-12-17	skip	https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/	AI attack tools are making margin calls on tech debt（安全报道）
+2026-12-17	skip	https://www.allstate.com/serviceupdate	Allstate has been attacked almost continuously by AI tools（服务公告）
+2026-12-17	skip	https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/	Condemn Alpöge and Anthropic's anti-scientific behavior（观点文）
