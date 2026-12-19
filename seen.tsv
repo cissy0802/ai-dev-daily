@@ -461,3 +461,27 @@ date	status	url	title
 2026-12-17	skip	https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/	AI attack tools are making margin calls on tech debt（安全报道）
 2026-12-17	skip	https://www.allstate.com/serviceupdate	Allstate has been attacked almost continuously by AI tools（服务公告）
 2026-12-17	skip	https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/	Condemn Alpöge and Anthropic's anti-scientific behavior（观点文）
+2026-12-18	skip	https://www.anthropic.com/news/expanding-safeguards-ai-research	Expanding our safeguards on AI research（政策帖，用于修改 anthropic-staged-internal-model-rollout）
+2026-12-18	skip	https://openai.com/index/human-oversight-of-ai-research	待存档 Staying in the loop: Measuring human oversight of agent-mediated AI research（存档存在但本次连接失败，未读全文）
+2026-12-18	skip	https://openai.com/index/how-we-built-intelligent-ui	待存档 How we built Intelligent UI in ChatGPT（存档存在但本次连接失败，未读全文）
+2026-12-18	skip	https://openai.com/index/introducing-gpt-live-1-2	Introducing GPT-Live-1.2（模型发布）
+2026-12-18	skip	https://openai.com/business/customer-stories/abundance-wealth-counselors	How a small wealth firm puts ChatGPT, Codex, and dots to work（厂商写客户案例）
+2026-12-18	skip	https://openai.com/business/customer-stories/qodo	Qodo reviews code 1.5x as fast（厂商写客户案例）
+2026-12-18	skip	https://openai.com/index/market-beyond-your-means	Market beyond your means（产品营销）
+2026-12-18	skip	https://openai.com/index/faster-inference-with-etched	Faster inference with Etched（合作/硬件）
+2026-12-18	skip	https://claude.com/resources/articles/morgan-stanley-works-with-claude	Morgan Stanley works with Claude（厂商写客户案例）
+2026-12-18	skip	https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards	Offer zero data retention（产品）
+2026-12-18	skip	https://claude.com/resources/articles/claude-for-microsoft-365-enterprise	Advancing Claude for Microsoft 365（产品）
+2026-12-18	skip	https://claude.com/resources/articles/connect-plugins-with-claude-account	Connect plugins with Claude account（产品）
+2026-12-18	skip	https://claude.com/resources/articles/seven-security-projects-defenders-start-now	Seven security projects defenders should start now（给客户的安全建议）
+2026-12-18	skip	https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture	Salesforce's Meir Amiel on safeguards（客户高管观点）
+2026-12-18	skip	https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/	Adding custom CodeQL queries（产品教程）
+2026-12-18	skip	https://research.google/blog/mathematical-proof-discovery-with-gemini/	Mathematical proof discovery with Gemini（研究）
+2026-12-18	skip	https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/	Model Specializer（研究系统）
+2026-12-18	skip	https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/	Europe search data sharing mandate（政策）
+2026-12-18	skip	https://github.com/anthropics/rattle	Anthropic's Rattle Language（研究预览发布，无内部工作方式数据）
+2026-12-18	skip	https://modulovalue.com/blog/bugs-in-a-verified-parser/	Three bugs in Anthropic's verified Rattle parser（语言 bug 分析）
+2026-12-18	skip	https://hamel.dev/blog/posts/benchmarks/	Lies, damned lies, and AI benchmarks（公开 benchmark 评析）
+2026-12-18	skip	https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/	Gemini Helium（模型发布）
+2026-12-18	skip	https://simonwillison.net/2026/Dec/18/hang-xu/	Quoting Hang Xu（观点引用）
+2026-12-18	skip	https://simonwillison.net/2026/Dec/18/search-open-data-portals/	Datasette Advent Day 18（个人工具）
