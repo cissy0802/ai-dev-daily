@@ -485,3 +485,14 @@ date	status	url	title
 2026-12-18	skip	https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/	Gemini Helium（模型发布）
 2026-12-18	skip	https://simonwillison.net/2026/Dec/18/hang-xu/	Quoting Hang Xu（观点引用）
 2026-12-18	skip	https://simonwillison.net/2026/Dec/18/search-open-data-portals/	Datasette Advent Day 18（个人工具）
+2026-12-20	pub	https://www.anthropic.com/research/progress-on-flashprove	Progress on FlashProve: New features and improved efficiency
+2026-12-20	skip	https://www.anthropic.com/news/model-hardware-standard-arm	Model Hardware Standard with Arm（合作/产品）
+2026-12-20	skip	https://simonwillison.net/2026/Dec/19/datasette-io/	How datasette.io is built（个人工具）
+2026-12-20	skip	https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/	Datasette Advent Day 20（个人工具）
+2026-12-20	skip	https://simonwillison.net/2026/Dec/19/maciej-ceglowski/	Quoting Maciej Cegłowski（观点引用）
+2026-12-20	skip	https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/	llm-openai-via-codex（个人工具发布）
+2026-12-20	skip	https://verne.sh/goodbye-anthropic/	Goodbye, Anthropic（观点文）
+2026-12-20	skip	https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/	OpenAI halts AI experiment（二手报道，401 打不开）
+2026-12-20	skip	https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned	EY study（问卷调查，非组织自身实践）
+2026-12-20	skip	https://danclark.org/blog/anthropic-verified-ai-guardrails	Anthropic's Endgame（观点文）
+2026-12-20	skip	https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html	Anthropic to block Claude from pretraining（政策报道）

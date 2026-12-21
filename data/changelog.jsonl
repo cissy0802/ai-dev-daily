@@ -272,3 +272,4 @@
 {"date": "2026-12-17", "id": "microsoft-tenant-feature-review-agent", "action": "add", "note": "新增：微软 IT 用 agent 初审内部功能上线申请，例外只转相关政策方、24 小时内可叫停，自动批准建议从 9.5% 升到 32%；eng-process 第 2 条 synthesis 加入此证据，压缩 Anthropic 和 GitHub 两句"}
 {"date": "2026-12-17", "id": "anthropic-conjectures-agent-funnel", "action": "add", "note": "新增：Anthropic 生物团队让 agent 互相批评、复现、打分后才把线索推给科学家，数万候选精选出数百条；未改 synthesis"}
 {"date": "2026-12-18", "id": "anthropic-staged-internal-model-rollout", "action": "update", "note": "修改：补充 Anthropic 试行新前沿模型内部用于能力研究前等待 14 天（依据 expanding-safeguards-ai-research）；未改 synthesis"}
+{"date": "2026-12-20", "id": "anthropic-flashprove-trust-claude-crypto", "action": "add", "note": "新增：Anthropic 用 Lean 形式化证明给 Claude 写的 FlashProve 协议把关，并提醒 agent 会钻规格空子；修订 quality-safety 第 7 条 synthesis，加入此条、移出微软测试平台引用"}
