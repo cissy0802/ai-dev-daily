@@ -496,3 +496,26 @@ date	status	url	title
 2026-12-20	skip	https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned	EY study（问卷调查，非组织自身实践）
 2026-12-20	skip	https://danclark.org/blog/anthropic-verified-ai-guardrails	Anthropic's Endgame（观点文）
 2026-12-20	skip	https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html	Anthropic to block Claude from pretraining（政策报道）
+2026-12-21	pub	https://www.anthropic.com/research/ai-changing-ai-research	How AI is changing AI research
+2026-12-21	pub	https://www.anthropic.com/news/piloting-a-speed-limit	Piloting a speed limit on AI self-improvement
+2026-12-21	skip	https://www.anthropic.com/research/aligning-claude	Sharing our current approach to aligning Claude（对齐训练方法报告）
+2026-12-21	skip	https://claude.dev/blog/getting-the-most-out-of-opus-5-6/	Getting the most out of Opus 5.6（模型使用指南）
+2026-12-21	skip	https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests	How Block orchestrates Claude Fable（厂商写客户案例，10 月旧帖）
+2026-12-21	skip	https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop	When to fold subagents into your main agent loop（开发指南）
+2026-12-21	skip	https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai	Uber's CISO on insider threat program（客户高管观点）
+2026-12-21	skip	https://devblogs.microsoft.com/engineering-at-microsoft/checkpointing-llm-training-at-36000-ranks-what-broke-and-what-scaled/	Checkpointing LLM training at 36,000 ranks（训练基础设施）
+2026-12-21	skip	https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/	Meta post-quantum cryptography migration（非 AI 工作方式）
+2026-12-21	skip	https://openai.com/index/voyager	Introducing OpenAI Voyager（产品发布）
+2026-12-21	skip	https://openai.com/index/gpt-ada-physics	GPT-Ada helps physicists（研究成果）
+2026-12-21	skip	https://openai.com/index/next-generation-game-development	The next generation of game development（产品营销）
+2026-12-21	skip	https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra	Hebbia gets the right answer in 40% fewer steps（厂商写客户案例）
+2026-12-21	skip	https://openai.com/index/introducing-gpt-6-2-cyber	Introducing GPT-6.2 Cyber（模型发布）
+2026-12-21	skip	https://simonwillison.net/2026/Dec/21/claude-5-6/	Claude 5.6 Sonnet and Opus（模型发布评测）
+2026-12-21	skip	https://simonwillison.net/2026/Dec/21/artificial-analysis/	Quoting Artificial Analysis（benchmark 引用）
+2026-12-21	skip	https://simonwillison.net/2026/Dec/21/datasette-files/	Datasette Advent Day 21（个人工具）
+2026-12-21	skip	https://commontraces.org/	Upload your agent logs（数据集征集）
+2026-12-21	skip	https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/	4k malicious agent skills on skills.sh（第三方安全报道）
+2026-12-21	skip	https://mutable.cc/blog/deepseek-is-crushing-anthropic/	DeepSeek prices and Anthropic（观点文）
+2026-12-21	skip	https://kevinnbass.github.io/anthropic-network-money-congress/	Congress members ties to Anthropic（政治）
+2026-12-21	skip	https://iacr.org/policy/ai_statement.html	IACR Board Statement on AI（政策声明）
+2026-12-21	skip	https://github.com/day50-dev/unrefuse	unrefuse plugin（工具发布）
