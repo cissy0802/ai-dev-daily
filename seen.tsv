@@ -519,3 +519,23 @@ date	status	url	title
 2026-12-21	skip	https://kevinnbass.github.io/anthropic-network-money-congress/	Congress members ties to Anthropic（政治）
 2026-12-21	skip	https://iacr.org/policy/ai_statement.html	IACR Board Statement on AI（政策声明）
 2026-12-21	skip	https://github.com/day50-dev/unrefuse	unrefuse plugin（工具发布）
+2026-12-22	pub	https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/	What if your data analytics agent can learn in between requests?
+2026-12-22	pub	https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/	Bringing real-time security oversight to AI agents
+2026-12-22	pub	https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/	How we got Gemini back to the frontier
+2026-12-22	skip	https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/	These are the Copilot skills GitHub employees use every day（产品教程，无内部数据）
+2026-12-22	skip	https://blog.github.com/open-source/git/highlights-from-git-2-98/	Highlights from Git 2.98（产品发布）
+2026-12-22	skip	https://www.anthropic.com/research/oss-scanner-dec-2026	OSS Scanner: Early results and updates（对外安全项目成果，非内部工作方式）
+2026-12-22	skip	https://www.anthropic.com/research/will-claude-discover-dark-matter	Will Claude discover dark matter?（外部科学家案例）
+2026-12-22	skip	https://www.anthropic.com/news/updating-claudes-constitution	Updating Claude's constitution（模型政策）
+2026-12-22	skip	https://claude.com/resources/articles/claude-3d-builds	Claude 3D Builds（产品发布）
+2026-12-22	skip	https://openai.com/index/openai-safety-cases-update	待存档 An update on OpenAI's approach to safety cases（存档存在但 web.archive.org 本次被出网策略拦截，未读全文）
+2026-12-22	skip	https://openai.com/index/chatgpt-financial-services-updates	The new ChatGPT for Financial Services（产品发布）
+2026-12-22	skip	https://openai.com/index/opening-an-openai-office-in-canada	Opening an OpenAI Office in Canada（公司新闻）
+2026-12-22	skip	https://developers.openai.com/blog/webmcp-with-dots	Web-based agent collaboration with dots（开发指南）
+2026-12-22	skip	https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/	Azure Functions Hosted Skills（产品发布）
+2026-12-22	skip	https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/	Embedding-free topic discovery in Google Shopping（研究方法）
+2026-12-22	skip	https://simonwillison.net/2026/Dec/22/opentelemetry-traces/	Using OpenTelemetry Traces in Datasette（个人工具）
+2026-12-22	skip	https://simonwillison.net/2026/Dec/22/llm-anthropic/	llm-anthropic 0.32（工具发布）
+2026-12-22	skip	https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/	Fetching and streaming user-provided URLs with safehttpx（库评测，非 AI 工作方式）
+2026-12-22	skip	https://mistral.ai/news/mistral-discovery/	Mistral Discovery（产品发布）
+2026-12-22	skip	https://mistral.ai/pricing/	Mistral Max-Tier（定价）

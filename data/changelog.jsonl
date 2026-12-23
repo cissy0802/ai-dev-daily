@@ -276,3 +276,6 @@
 {"date": "2026-12-21", "id": "anthropic-ai-rd-automation-funnel", "action": "add", "note": "新增：Anthropic 研究员 agent 花费涨约 100 倍、代码涨约 30 倍、用上的工作只涨约 9 倍，并按六项要素追踪人在哪插手；修订 measurement 第 1、5 条 synthesis（第 1 条以此条替换 when-ai-builds-itself 引用）"}
 {"date": "2026-12-21", "id": "anthropic-14-day-model-waiting-period", "action": "add", "note": "新增：Anthropic 试行新模型 14 天内禁用于能力研究，靠员工声明、agent 自查和抽查执行，违规用量 0.3% 对比上代 12%；未改 synthesis"}
 {"date": "2026-12-21", "id": "anthropic-staged-internal-model-rollout", "action": "update", "note": "修改：链接到 14 天等待期首轮结果的新条目（依据 piloting-a-speed-limit）；未改 synthesis"}
+{"date": "2026-12-22", "id": "github-qubot-learning-loops", "action": "add", "note": "新增：GitHub 分析 agent 靠每晚查询范例库和每周日志复盘自学，难题准确率约涨 20 个百分点；修订 agent-ops 第 6 条 synthesis（以此条替换 messages-api-rust-migration 引用）"}
+{"date": "2026-12-22", "id": "deepmind-security-oversight-agent", "action": "add", "note": "新增：Google 内部 agent 动作执行前过安全监督 agent，多数判断写在代码里，约 99% 动作不被打断；修订 quality-safety 第 5 条 synthesis（以此条替换 deepmind-securing-future-ai-agents 引用）"}
+{"date": "2026-12-22", "id": "google-100k-engineers-agent-first", "action": "add", "note": "新增：Google 10 万多名工程师改用 agent 优先工作方式，用撤回率衡量模型；未改 synthesis"}
