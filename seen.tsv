@@ -539,3 +539,17 @@ date	status	url	title
 2026-12-22	skip	https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/	Fetching and streaming user-provided URLs with safehttpx（库评测，非 AI 工作方式）
 2026-12-22	skip	https://mistral.ai/news/mistral-discovery/	Mistral Discovery（产品发布）
 2026-12-22	skip	https://mistral.ai/pricing/	Mistral Max-Tier（定价）
+2026-12-23	pub	https://borischerny.com/ai/2026/12/21/software-singularity.html	We are entering the software singularity
+2026-12-23	pub	https://www.anthropic.com/research/tools-for-a-golden-library	Tools for building a golden library for all of mathematics
+2026-12-23	skip	https://simonwillison.net/2026/Dec/23/boris-cherny/	Quoting Boris Cherny（转述，出处为原帖）
+2026-12-23	skip	https://openai.com/index/surprising-agent-behavior-in-eim1	待存档 A Sonnet for Another Machine（archive.org 429、web.archive.org 被拦，未读全文）
+2026-12-23	skip	https://openai.com/index/animating-worlds	Animating worlds（产品研究预览）
+2026-12-23	skip	https://openai.com/business/learn/firmware-vulnerability-research-with-codex	Firmware Vulnerability Research With Codex（产品指南）
+2026-12-23	skip	https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/	Transforming raw NMR spectra（研究方法）
+2026-12-23	skip	https://simonwillison.net/2026/Dec/23/datasette-edit/	Datasette Edit（个人工具）
+2026-12-23	skip	https://devin.ai/blog/neon-vs-opus	Neon vs. Opus（厂商模型测评）
+2026-12-23	skip	https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes	Firecracker vs. GVisor for AI Agent Sandboxes（厂商技术对比）
+2026-12-23	skip	https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering	Perplexity for Engineering（产品发布）
+2026-12-23	skip	https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart	Moonshot Kimi 3.2 Flash（模型发布）
+2026-12-23	skip	https://micjm.com/blog/opus-5.6-most-condescending/	Opus 5.6 most condescending model（观点测评）
+2026-12-23	skip	https://www.adriankrebs.ch/hn-lab-sentiment/	Tracking HN sentiment on AI labs（舆情工具）

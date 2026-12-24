@@ -279,3 +279,6 @@
 {"date": "2026-12-22", "id": "github-qubot-learning-loops", "action": "add", "note": "新增：GitHub 分析 agent 靠每晚查询范例库和每周日志复盘自学，难题准确率约涨 20 个百分点；修订 agent-ops 第 6 条 synthesis（以此条替换 messages-api-rust-migration 引用）"}
 {"date": "2026-12-22", "id": "deepmind-security-oversight-agent", "action": "add", "note": "新增：Google 内部 agent 动作执行前过安全监督 agent，多数判断写在代码里，约 99% 动作不被打断；修订 quality-safety 第 5 条 synthesis（以此条替换 deepmind-securing-future-ai-agents 引用）"}
 {"date": "2026-12-22", "id": "google-100k-engineers-agent-first", "action": "add", "note": "新增：Google 10 万多名工程师改用 agent 优先工作方式，用撤回率衡量模型；未改 synthesis"}
+{"date": "2026-12-23", "id": "anthropic-claude-code-team-drops-roadmaps", "action": "add", "note": "新增：Claude Code 团队路线图从 6 个月缩到 1 个月后放弃长期规划，Claude 写的合并代码接近 100%；修订 org-roles 第 4 条 synthesis（加入此条，删去元工作翻倍一句）"}
+{"date": "2026-12-23", "id": "lean-golden-library-agent-roles", "action": "add", "note": "新增：数学家带 agent 群形式化量子拓扑，测试、作者、评审隔离，锁定题目、埋错测测试、决策卡；修订 agent-ops 第 3 条 synthesis（以此条替换 google-antigravity-teamwork-internal-infra 引用，后者仍在第 4 条）"}
+{"date": "2026-12-23", "id": "anthropic-when-ai-builds-itself", "action": "update", "note": "补充 Boris Cherny 12 月 21 日博客的后续口径：占比接近 100%"}
