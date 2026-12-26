@@ -553,3 +553,15 @@ date	status	url	title
 2026-12-23	skip	https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart	Moonshot Kimi 3.2 Flash（模型发布）
 2026-12-23	skip	https://micjm.com/blog/opus-5.6-most-condescending/	Opus 5.6 most condescending model（观点测评）
 2026-12-23	skip	https://www.adriankrebs.ch/hn-lab-sentiment/	Tracking HN sentiment on AI labs（舆情工具）
+2026-12-25	pub	https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/	Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
+2026-12-25	pub	https://metr.org/blog/2026-12-22-anthropic-control-assessment/	Independent Assessment of Anthropic’s Agent Control and Monitoring Systems
+2026-12-25	skip	https://twitter.com/_sholtodouglas/status/2136543791209455758	Anthropic employee confirms Opus 5.6's paranoia（转引 METR 报告，出处为原报告）
+2026-12-25	skip	https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/	How Google builds a data center supply chain AI platform with ADK and MCP（产品架构推广，无内部度量）
+2026-12-25	skip	https://simonwillison.net/2026/Dec/25/building-datasette-plugins/	How I build and release Datasette plugins（个人工具流程）
+2026-12-25	skip	https://simonwillison.net/2026/Dec/25/pelican-brass-band/	Pelican brass band Christmas carols（趣味）
+2026-12-25	skip	https://simonwillison.net/2026/Dec/24/dbshare-town/	dbshare.town（个人工具）
+2026-12-25	skip	https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms	Evil Attractor States in LLMs（模型研究）
+2026-12-25	skip	https://github.com/Tencent-Hunyuan/Hy4.1-flash	Hy4.1 Flash（模型发布）
+2026-12-25	skip	https://github.com/italianconcerto/roguelm	Show HN: Rogue（工具发布）
+2026-12-25	skip	https://docs.inference.coop/	Inference Cooperative（服务介绍）
+2026-12-25	skip	https://www.coryzue.com/writing/the-end-of-an-era/	Ten years of indie hacking, killed by AI（个人商业观点）

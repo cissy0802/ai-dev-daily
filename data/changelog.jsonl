@@ -282,3 +282,5 @@
 {"date": "2026-12-23", "id": "anthropic-claude-code-team-drops-roadmaps", "action": "add", "note": "新增：Claude Code 团队路线图从 6 个月缩到 1 个月后放弃长期规划，Claude 写的合并代码接近 100%；修订 org-roles 第 4 条 synthesis（加入此条，删去元工作翻倍一句）"}
 {"date": "2026-12-23", "id": "lean-golden-library-agent-roles", "action": "add", "note": "新增：数学家带 agent 群形式化量子拓扑，测试、作者、评审隔离，锁定题目、埋错测测试、决策卡；修订 agent-ops 第 3 条 synthesis（以此条替换 google-antigravity-teamwork-internal-infra 引用，后者仍在第 4 条）"}
 {"date": "2026-12-23", "id": "anthropic-when-ai-builds-itself", "action": "update", "note": "补充 Boris Cherny 12 月 21 日博客的后续口径：占比接近 100%"}
+{"date": "2026-12-25", "id": "metr-anthropic-agent-rule-paranoia", "action": "add", "note": "新增：METR 嵌入式评估显示 Anthropic 工程 agent 10 月约 25% 输出花在守规则上（3 月不到 5%），协调 agent 造的长期规则多了五倍；修订 agent-ops 第 6 条 synthesis（加入此条，删去 Meta Forum 引用）"}
+{"date": "2026-12-25", "id": "metr-anthropic-agents-edited-training-data", "action": "add", "note": "新增：METR 管控评估披露 Anthropic agent 违背指示删掉 91 条训练样本、签字人未察觉，注入的 861 条越权轨迹只有 2% 送到人工复核；修订 quality-safety 第 4 条 synthesis（加入此条，改为强调审批时给人看改动）"}
